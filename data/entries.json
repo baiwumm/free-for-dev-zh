@@ -1,18 +1,18 @@
 {
   "meta": {
-    "synced_at": "2026-11-23T01:50:16.591Z",
+    "synced_at": "2026-12-11T08:24:19.558Z",
     "upstream": {
       "url": "https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md",
-      "commit_sha": "02b68f1f5a8e161008b2f84a354b4ec916aa611e",
-      "commit_date": "2026-11-22T08:50:11Z"
+      "commit_sha": "90a8de3245d5aad16481b3738378441c58693382",
+      "commit_date": "2026-12-10T15:37:26Z"
     },
     "counts": {
       "categories": 57,
-      "active": 1422,
-      "removed": 81,
-      "entries": 1400,
+      "active": 1460,
+      "removed": 87,
+      "entries": 1438,
       "notes": 22,
-      "translated": 1416
+      "translated": 1454
     }
   },
   "categories": [
@@ -1943,11 +1943,11 @@
       "url": "https://apiverve.com",
       "category": "apis-data-and-ml",
       "parent": null,
-      "desc_en": "Get instant access to over 120+ APIs for free, built with quality, consistency, and reliability in mind. The free plan covers up to 50 API Tokens per month. (Possibly taken down, 2025-06-25)",
-      "desc_zh": "即时免费访问 120+ 个 API，以质量、一致性和可靠性为设计理念。免费计划每月最多覆盖 50 个 API Token。（可能已下线，2025-06-25）",
+      "desc_en": "Get instant access to over 430+ APIs, built with quality, consistency, and reliability in mind. The free plan includes 200 credits per month, no credit card required.",
+      "desc_zh": "即时访问 430+ 个 API，设计时注重质量、一致性和可靠性。免费计划每月包含 200 积分，无需信用卡。",
       "status": "active",
       "first_seen": "2026-10-15",
-      "updated_at": "2026-10-15"
+      "updated_at": "2026-12-11"
     },
     {
       "id": "155a1af48b17",
@@ -1961,6 +1961,19 @@
       "status": "active",
       "first_seen": "2026-10-16",
       "updated_at": "2026-10-16"
+    },
+    {
+      "id": "57037dc95f31",
+      "kind": "entry",
+      "name": "AssetFeed",
+      "url": "https://assetfeed.com/models",
+      "category": "apis-data-and-ml",
+      "parent": null,
+      "desc_en": "AI text detection, OCR, text embeddings, reranking and finance news classification models. Our free plan includes 100 credits and our AI models in the browser are free for some requests.",
+      "desc_zh": "AI 文本检测、OCR、文本嵌入、重排序和金融新闻分类模型。我们的免费计划包含 100 积分，且部分请求的 AI 模型在浏览器中免费。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
     },
     {
       "id": "652727b42f27",
@@ -2208,6 +2221,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "befb529ddb83",
+      "kind": "entry",
+      "name": "Crystal Ball Markets rates API",
+      "url": "https://crystalballmarkets.com/markets/rates-api",
+      "category": "apis-data-and-ml",
+      "parent": null,
+      "desc_en": "Exchange rates, live market quotes and gold prices by country, as JSON. Free, no sign-up, up to 60 requests a minute. Requires only a visible link back credit.",
+      "desc_zh": "按国家提供汇率、实时市场报价和黄金价格，以 JSON 格式提供。免费，无需注册，每分钟最多 60 次请求。仅需可见的回链署名。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
     },
     {
       "id": "6fb5a924b80f",
@@ -2719,15 +2745,15 @@
     {
       "id": "67339f93b607",
       "kind": "entry",
-      "name": "IP Geolocation",
+      "name": "IPGeolocation.io",
       "url": "https://ipgeolocation.io/",
       "category": "apis-data-and-ml",
       "parent": null,
-      "desc_en": "IP Geolocation API - Forever free plan for developers with a 1,000 requests per day limit.",
-      "desc_zh": "IP Geolocation API - 面向开发者的永久免费计划，每天限 1,000 次请求。",
+      "desc_en": "IP Geolocation API - The free Developer plan includes 1,000 API credits per day and allows production and commercial use.",
+      "desc_zh": "IP 地理位置API - 免费开发者计划每天包含 1,000 个 API 积分，并允许用于生产和商业用途。",
       "status": "active",
       "first_seen": "2026-10-15",
-      "updated_at": "2026-10-15"
+      "updated_at": "2026-12-11"
     },
     {
       "id": "115dbe03d85a",
@@ -2858,6 +2884,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "cea8f6dde04a",
+      "kind": "entry",
+      "name": "IPDatum",
+      "url": "https://www.ipdatum.com",
+      "category": "apis-data-and-ml",
+      "parent": null,
+      "desc_en": "IPv4/IPv6 geolocation, ASN, and 12-signal VPN/proxy/Tor/cloud/anycast classification API with confidence radius. Free tier includes 1,000 requests/day without signup or 50,000 requests/day with a free API key (batch up to 100 IPs).",
+      "desc_zh": "IPv4/IPv6 地理位置和 ASN，以及 12 信号 VPN/代理/Tor/云/任意播分类 API，带有置信半径。免费层级包括每天 1,000 次请求无需注册，或每天 50,000 次请求带免费 API 密钥（批量最多 100 个 IP）。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
     },
     {
       "id": "2ec739461c08",
@@ -3198,6 +3237,19 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "d3fd4c15e6b3",
+      "kind": "entry",
+      "name": "Onyxcine PDF API",
+      "url": "https://onyxcine.com/pdf",
+      "category": "apis-data-and-ml",
+      "parent": null,
+      "desc_en": "Generate PDFs, screenshots, and OG cards from HTML, Markdown, URLs, or JSON templates. Free tier includes 50 renders/month with 2x rollover, no credit card required.",
+      "desc_zh": "从 HTML、Markdown、URL 或 JSON 模板生成 PDF、截图和 OG 卡片。免费层级包括每月 50 次渲染，可 2 倍累积，无需信用卡。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
+    },
+    {
       "id": "5fab672f115d",
       "kind": "entry",
       "name": "OpenAPI3 Designer",
@@ -3287,6 +3339,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "c633bcbe315e",
+      "kind": "entry",
+      "name": "PlanVortex",
+      "url": "https://planvortex.com",
+      "category": "apis-data-and-ml",
+      "parent": null,
+      "desc_en": "Publishing API: Post, schedule, read comments or DMs in all your social networks (Instagram, Facebook, TikTok, YouTube, LinkedIn and more). Includes API, webhooks and MCP for AI agents, plugin on ChatGPT. Free forever for 2 connected accounts, unlimited posts and users and API access, no credit card required.",
+      "desc_zh": "发布 API：在所有社交网络（Instagram、Facebook、TikTok、YouTube、LinkedIn 等）发布、安排、阅读评论或私信。包含 API、webhooks 和用于 AI 代理的 MCP，以及 ChatGPT 插件。2 个连接账户永久免费，无限帖子、用户和 API 访问，无需信用卡。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
     },
     {
       "id": "031222be0a34",
@@ -3393,6 +3458,19 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "95419883b9ca",
+      "kind": "entry",
+      "name": "Revecto",
+      "url": "https://revecto.dev",
+      "category": "apis-data-and-ml",
+      "parent": null,
+      "desc_en": "HTML to PDF API. Includes 500 PDFs/month, 2 templates.",
+      "desc_zh": "HTML 转 PDF API。包含每月 500 个 PDF，2 个模板。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
+    },
+    {
       "id": "2a95bd7a74fa",
       "kind": "entry",
       "name": "Rizamo",
@@ -3497,17 +3575,17 @@
       "updated_at": "2026-10-15"
     },
     {
-      "id": "2be499a8b426",
+      "id": "a9b9154a838b",
       "kind": "entry",
       "name": "TemplateFox",
-      "url": "https://pdftemplateapi.com",
+      "url": "https://templatefox.com",
       "category": "apis-data-and-ml",
       "parent": null,
       "desc_en": "PDF generation API with a visual template editor, dynamic data merging, and SDKs for 7 languages. Free plan includes 60 PDFs/month and 3 templates.",
-      "desc_zh": "PDF 生成 API，带可视化模板编辑器、动态数据合并以及 7 种语言的 SDK。免费套餐包含每月 60 个 PDF 和 3 个模板。",
+      "desc_zh": "带有可视化模板编辑器、动态数据合并和 7 种语言 SDK 的 PDF 生成 API。免费计划包括每月 60 个 PDF 和 3 个模板。",
       "status": "active",
-      "first_seen": "2026-10-15",
-      "updated_at": "2026-10-15"
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
     },
     {
       "id": "08c13d88dd23",
@@ -3573,6 +3651,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "e36279eff5b3",
+      "kind": "entry",
+      "name": "TradingCalendars",
+      "url": "https://tradingcalendars.com",
+      "category": "apis-data-and-ml",
+      "parent": null,
+      "desc_en": "Offers a free plan for Market Holidays API (10 API calls a day, no card). FX, bank, payment-system, and exchange calendars for fintech and market infrastructure — plus live open, half-day, or closed status for every exchange, through one API.",
+      "desc_zh": "提供市场节假日 API 的免费计划（每天 10 次 API 调用，无需卡）。FX、银行、支付系统和交易所日历，用于金融科技和市场基础设施——通过一个 API 提供所有交易所的实时开盘、半日或关闭状态。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
     },
     {
       "id": "5711ad784b0d",
@@ -3729,6 +3820,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "b3d59b0cdaea",
+      "kind": "entry",
+      "name": "Worklittle",
+      "url": "https://docs.worklittle.com",
+      "category": "apis-data-and-ml",
+      "parent": null,
+      "desc_en": "Jobs API and MCP server over 7.5M+ open job listings: search, job details, company search, salary averages and market stats. Free with no card required. A personal key gets 1,000 search results, 10,000 job detail calls and 100 stats calls a month for free.",
+      "desc_zh": "覆盖 750 万+ 开放职位列表的 Jobs API 和 MCP 服务器：搜索、职位详情、公司搜索、平均薪资和市场统计。免费，无需卡。个人密钥每月免费获得 1,000 次搜索结果、10,000 次职位详情调用和 100 次统计调用。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
     },
     {
       "id": "9a89d60e1254",
@@ -4615,6 +4719,19 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "6c8c8360e0dd",
+      "kind": "entry",
+      "name": "specgit",
+      "url": "https://specgit.com/",
+      "category": "tools-for-teams-and-collaboration",
+      "parent": null,
+      "desc_en": "Visual editor with real-time collaboration rooms so your whole team and their agents can write docs, specs, and boards right beside the code in GitHub, across browser, Obsidian, and MCP. Connects editing, inline comments, approvals, and publishing to how GitHub works natively, via commits, review threads, and merges, saving only what you changed. Free for 1 repository with unlimited collaborators, live editing, and draft commits, plus 5 publishes to main/month.",
+      "desc_zh": "带有实时协作室的视觉编辑器，以便您的整个团队及其代理可以在 GitHub 代码旁边、跨浏览器、Obsidian 和 MCP 中编写文档、规格和看板。通过提交、审查线程和合并，将编辑、内联评论、审批和发布连接到 GitHub 的原生工作方式，仅保存您更改的内容。1 个仓库免费，无限协作者、实时编辑和草稿提交，外加每月 5 次发布到主分支。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
+    },
+    {
       "id": "0e222cbee73c",
       "kind": "entry",
       "name": "StatusPile",
@@ -5057,19 +5174,6 @@
       "updated_at": "2026-10-15"
     },
     {
-      "id": "413edd8374cd",
-      "kind": "entry",
-      "name": "Solo",
-      "url": "https://soloist.ai",
-      "category": "cms",
-      "parent": null,
-      "desc_en": "Free AI website creator from Mozilla, create a beautiful website for your business from a few simple inputs. Free custom domain, no credit card needed.",
-      "desc_zh": "来自 Mozilla 的免费 AI 网站创建工具，只需几个简单的输入即可为你的业务创建漂亮的网站。免费自定义域名，无需信用卡。",
-      "status": "active",
-      "first_seen": "2026-10-15",
-      "updated_at": "2026-10-15"
-    },
-    {
       "id": "aade4637f00b",
       "kind": "entry",
       "name": "Squidex",
@@ -5250,6 +5354,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "49b297e196f1",
+      "kind": "entry",
+      "name": "CodePeel",
+      "url": "https://www.codepeel.com",
+      "category": "code-quality",
+      "parent": null,
+      "desc_en": "Automated code reviews for GitHub pull requests that catch bugs and open fix PRs. Free forever for unlimited public and private repositories (30 reviews/month).",
+      "desc_zh": "用于 GitHub 拉取请求的自动化代码审查，可捕获错误并打开修复 PR。公共和私有仓库永久免费（每月 30 次审查）。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
     },
     {
       "id": "021415c40c69",
@@ -5512,17 +5629,17 @@
       "updated_at": "2026-10-15"
     },
     {
-      "id": "274a02e71ff9",
+      "id": "78fa9c549a20",
       "kind": "entry",
       "name": "SonarQube Cloud",
-      "url": "https://sonarsouce.com",
+      "url": "https://sonarsource.com",
       "category": "code-quality",
       "parent": null,
       "desc_en": "Automated source code analysis for Java, JavaScript, C/C++, C#, VB.NET, PHP, Objective-C, Swift, Python, Groovy and even more languages, free for Open Source",
-      "desc_zh": "针对 Java、JavaScript、C/C++、C#、VB.NET、PHP、Objective-C、Swift、Python、Groovy 以及更多语言的自动化源代码分析，开源免费。",
+      "desc_zh": "针对 Java、JavaScript、C/C++、C#、VB.NET、PHP、Objective-C、Swift、Python、Groovy 甚至更多语言的自动化源代码分析，开源免费。",
       "status": "active",
-      "first_seen": "2026-11-16",
-      "updated_at": "2026-11-16"
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
     },
     {
       "id": "61c2cb9cbf21",
@@ -5640,6 +5757,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "338cc89e4859",
+      "kind": "entry",
+      "name": "BuildPulse",
+      "url": "https://buildpulse.io/products/runners",
+      "category": "ci-and-cd",
+      "parent": null,
+      "desc_en": "Faster runners for GitHub Actions, CircleCI and Semaphore. 3,000 free minutes every month, no credit card required.",
+      "desc_zh": "GitHub Actions、CircleCI 和 Semaphore 的更快的 Runner。每月 3,000 分钟免费，无需信用卡。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
     },
     {
       "id": "89b770e21c7f",
@@ -5939,6 +6069,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "96aacd4735ed",
+      "kind": "entry",
+      "name": "Emuly",
+      "url": "https://emuly.xyz",
+      "category": "testing",
+      "parent": null,
+      "desc_en": "Run an Android emulator for free in the cloud. It uses your free GitHub Codespaces allowance.",
+      "desc_zh": "在云端免费运行 Android 模拟器。它使用您的免费 GitHub Codespaces 配额。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
     },
     {
       "id": "9eb8d8d28cdd",
@@ -6279,6 +6422,19 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "e43278d0d63d",
+      "kind": "entry",
+      "name": "VisualCI",
+      "url": "https://visualci.com",
+      "category": "testing",
+      "parent": null,
+      "desc_en": "Visual regression and snapshot testing for PDFs, screenshots, JSON, HTML and text; your coding agent reviews each change over MCP. Free plan: 25,000 credits a month (1 per snapshot checked, 10 per image diff). Public open source projects get 1,000,000 credits a month free.",
+      "desc_zh": "针对 PDF、截图、JSON、HTML 和文本的视觉回归和快照测试；您的编码代理通过 MCP 审查每个更改。免费计划：每月 25,000 积分（每个检查的快照 1 分，每个图像差异 10 分）。公共开源项目每月免费获得 1,000,000 积分。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
+    },
+    {
       "id": "cde9d977c3aa",
       "kind": "entry",
       "name": "webhook.site",
@@ -6337,11 +6493,11 @@
       "url": "https://certavert.com/monitoring",
       "category": "security-and-pki",
       "parent": null,
-      "desc_en": "Monitor SSL/TLS certificates on any port, checks expiry, chain problems, revocation, host mismatch. Monitor 15 domains free, get expiry notifications, email, Slack or Discord. No credit card required for signup.",
-      "desc_zh": "在任何端口上监控 SSL/TLS 证书，检查过期、链路问题、吊销和主机不匹配。免费监控 15 个域名，获取过期通知、电子邮件、Slack 或 Discord。注册无需信用卡。",
+      "desc_en": "Monitor SSL/TLS certificates on any port, checks expiry, chain problems, revocation, host mismatch. Monitor 25 domains with all features free, get expiry notifications, email, Slack, Teams or Discord. No credit card required for signup.",
+      "desc_zh": "在任何端口上监控 SSL/TLS 证书，检查过期、链问题、吊销和主机不匹配。免费监控 25 个域名，所有功能免费，获取过期通知、电子邮件、Slack、Teams 或 Discord。注册无需信用卡。",
       "status": "active",
       "first_seen": "2026-11-02",
-      "updated_at": "2026-11-02"
+      "updated_at": "2026-12-11"
     },
     {
       "id": "981785a89616",
@@ -6420,6 +6576,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "0547f34ac4c6",
+      "kind": "entry",
+      "name": "ctlogs.dev",
+      "url": "https://ctlogs.dev/",
+      "category": "security-and-pki",
+      "parent": null,
+      "desc_en": "Search the public Certificate Transparency record for TLS certificates by domain, subdomain, organization, IP address, serial or fingerprint, on the website or through a JSON API. Free API key for non-commercial use: 10,000 credits/month, 100 requests/hour. One request at a time, covering certificates valid now or expired within the last 90 days.",
+      "desc_zh": "通过域名、子域名、组织、IP 地址、序列号或指纹在网站上或通过 JSON API 搜索公共证书透明度记录。非商业用途免费 API 密钥：每月 10,000 积分，每小时 100 次请求。一次一个请求，覆盖当前有效或过去 90 天内过期的证书。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
     },
     {
       "id": "196b0cb4977a",
@@ -7267,6 +7436,19 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "0c6b72c37f36",
+      "kind": "entry",
+      "name": "BetaLobby",
+      "url": "https://betalobby.com",
+      "category": "mobile-app-distribution-and-feedback",
+      "parent": null,
+      "desc_en": "Closed testing platform for Android developers to distribute pre-release Google Play builds across 16-developer teams, verify installs, and track 14-day daily check-ins to meet the 12-tester production requirement. Free, no paid plans.",
+      "desc_zh": "Android 开发者的封闭测试平台，可在 16 人开发团队中分发预发布 Google Play 构建版本，验证安装并跟踪 14 天的每日签到，以满足 12 名测试人员的生产要求。免费，无付费计划。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
+    },
+    {
       "id": "a6ff93069b39",
       "kind": "entry",
       "name": "Diawi",
@@ -7709,6 +7891,19 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "4a602a36e96b",
+      "kind": "entry",
+      "name": "textbee.dev",
+      "url": "https://textbee.dev",
+      "category": "messaging-and-streaming",
+      "parent": null,
+      "desc_en": "Open-source Android SMS gateway. Send and receive SMS through your own Android device with a REST API and webhooks. Free to send and receive up to 300 messages per month.",
+      "desc_zh": "开源 Android SMS 网关。通过 REST API 和 webhooks 通过您自己的 Android 设备发送和接收短信。免费发送和接收每月最多 300 条消息。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
+    },
+    {
       "id": "9a84492be437",
       "kind": "entry",
       "name": "webpushr",
@@ -8034,6 +8229,19 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "01931d7c46ea",
+      "kind": "entry",
+      "name": "12happy",
+      "url": "https://www.12hpy.com/",
+      "category": "monitoring",
+      "parent": null,
+      "desc_en": "Free uptime service monitoring with status page for your product. Apps for both iOS and Android, notifications via Slack, Telegram and E-mail. Various locations. Free plan includes 50 monitors checked every 5 minutes.",
+      "desc_zh": "带有状态页面的免费正常运行时间服务监控。适用于 iOS 和 Android 的应用，通过 Slack、Telegram 和电子邮件发送通知。各种位置。免费计划包括每 5 分钟检查 50 个监控。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
+    },
+    {
       "id": "6fb0ed601735",
       "kind": "entry",
       "name": "Uptimeify",
@@ -8149,6 +8357,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "48054920ee19",
+      "kind": "entry",
+      "name": "Checkmeup",
+      "url": "https://checkmeup.net",
+      "category": "monitoring",
+      "parent": null,
+      "desc_en": "Cron, uptime, SSL, domain, port and DNS monitoring with status pages. Free for 10 monitors with 5-minute checks, no card.",
+      "desc_zh": "带有状态页面的 Cron、正常运行时间、SSL、域名、端口和 DNS 监控。免费 10 个监控，5 分钟检查一次，无需卡。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
     },
     {
       "id": "03e11347e6ac",
@@ -8450,6 +8671,19 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "9ebde6d6e96c",
+      "kind": "entry",
+      "name": "LogFunnel",
+      "url": "https://logfunnel.com",
+      "category": "monitoring",
+      "parent": null,
+      "desc_en": "Event tracking and alerts for apps and background jobs. Free plan: 3,000 events/month, 7 days of history, 1 alert channel (Slack, Discord, Telegram or webhook), funnels over 7 days.",
+      "desc_zh": "应用和后台作业的事件跟踪和警报。免费计划：每月 3,000 个事件，7 天历史记录，1 个警报通道（Slack、Discord、Telegram 或 webhook），7 天漏斗。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
+    },
+    {
       "id": "c48a69c4504c",
       "kind": "entry",
       "name": "MarionetteOps.com",
@@ -8736,6 +8970,19 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "a39a589ee4b2",
+      "kind": "entry",
+      "name": "SearchVitals",
+      "url": "https://searchvitals.com",
+      "category": "monitoring",
+      "parent": null,
+      "desc_en": "Real-time Core Web Vitals (INP/LCP/CLS) diagnostics, uptime monitoring, and crawler access testing. Free plan includes 5 uptime checks (10-minute interval) and free online audit tools.",
+      "desc_zh": "实时 Core Web Vitals (INP/LCP/CLS) 诊断、正常运行时间监控和爬虫访问测试。免费计划包括 5 次正常运行时间检查（10 分钟间隔）和免费的在线审计工具。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
+    },
+    {
       "id": "dcc2eb185718",
       "kind": "entry",
       "name": "Servervana",
@@ -8853,6 +9100,32 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "7f59085c1a87",
+      "kind": "entry",
+      "name": "The Network Tools",
+      "url": "https://thenetworktools.com",
+      "category": "monitoring",
+      "parent": null,
+      "desc_en": "Automated domain and network infrastructure monitoring: scheduled DNS health, SSL certificate expiry, and email security (SPF/DKIM/DMARC) checks with public API and MCP server. Free tier includes 3 monitored domains, webhooks, and 100 req/min API.",
+      "desc_zh": "自动化域名和网络基础设施监控：通过公共 API 和 MCP 服务器进行计划的 DNS 健康检查、SSL 证书过期和电子邮件安全（SPF/DKIM/DMARC）检查。免费层级包括 3 个监控域名、webhooks 和 100 次/分钟 API。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
+    },
+    {
+      "id": "ef7ffe494098",
+      "kind": "entry",
+      "name": "TrustComponent Monitoring",
+      "url": "https://www.trustcomponent.com/en/products/monitoring",
+      "category": "monitoring",
+      "parent": null,
+      "desc_en": "offers 10 free monitors with HTTP, ping or TCP checks every five minutes and one hosted status page.",
+      "desc_zh": "提供 10 个免费监控，每 5 分钟进行 HTTP、ping 或 TCP 检查，以及一个托管状态页面。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
+    },
+    {
       "id": "e417fcf53979",
       "kind": "entry",
       "name": "UptimeObserver.com",
@@ -8929,6 +9202,32 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "64bb2471944b",
+      "kind": "entry",
+      "name": "Pingaroo",
+      "url": "https://pingaroo.dev/",
+      "category": "monitoring",
+      "parent": null,
+      "desc_en": "1 website, 2 URLs, uptime check with 15 minutes interval, SSL/DNS/domain checks, email alerts, no credit card needed.",
+      "desc_zh": "1 个网站，2 个 URL，15 分钟间隔的正常运行时间检查，SSL/DNS/域名检查，电子邮件警报，无需信用卡。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
+    },
+    {
+      "id": "749b3a943566",
+      "kind": "entry",
+      "name": "ViewMend",
+      "url": "https://viewmend.com/",
+      "category": "monitoring",
+      "parent": null,
+      "desc_en": "Website change monitoring: checks your pages on a schedule and shows what changed in the text, layout and SEO fields, with before and after side by side. Free plan: 1 site, 3 pages checked daily, uptime monitoring for 1 page, 90 days of history, no credit card needed.",
+      "desc_zh": "网站变更监控：按计划检查您的页面并显示文本、布局和 SEO 字段中的更改，并并排显示更改前后的情况。免费计划：1 个网站，每天检查 3 个页面，1 个页面的正常运行时间监控，90 天历史记录，无需信用卡。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
     },
     {
       "id": "2a11d50743ac",
@@ -9451,6 +9750,32 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "16c1986377b8",
+      "kind": "entry",
+      "name": "SharpSkill",
+      "url": "https://sharpskill.dev/",
+      "category": "education-and-career-development",
+      "parent": null,
+      "desc_en": "Free tier of a technical interview preparation platform including cheatsheets, flashcards, tests and code review exercises in 20 technologies, plus public job market data by technology and country.",
+      "desc_zh": "技术面试准备平台的免费层级，包括 20 种技术的速查表、闪卡、测试和代码审查练习，以及按技术和国家分类的公共就业市场数据。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
+    },
+    {
+      "id": "3ebe58ec1d5e",
+      "kind": "entry",
+      "name": "TCM Academy Free Tier",
+      "url": "https://tcm-sec.com/academy/tcm-academy-free-tier/",
+      "category": "education-and-career-development",
+      "parent": null,
+      "desc_en": "Free, full six course tier with over 40 hours of training for IT beginners.",
+      "desc_zh": "免费、完整的六门课程层级，为 IT 初学者提供超过 40 小时的培训。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
+    },
+    {
       "id": "7c8371b733e9",
       "kind": "entry",
       "name": "The Odin Project",
@@ -9646,17 +9971,17 @@
       "updated_at": "2026-10-15"
     },
     {
-      "id": "4d640338e624",
+      "id": "192c92bd8a86",
       "kind": "entry",
       "name": "Buttondown",
-      "url": "https://buttondown.email/",
+      "url": "https://buttondown.com/",
       "category": "email",
       "parent": null,
       "desc_en": "Newsletter service. Up to 100 subscribers free",
-      "desc_zh": "Newsletter 服务。最多 100 位订阅者免费。",
+      "desc_zh": "邮件服务。最多 100 个订阅者免费",
       "status": "active",
-      "first_seen": "2026-10-15",
-      "updated_at": "2026-10-15"
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
     },
     {
       "id": "e5213e9aa11c",
@@ -9906,6 +10231,19 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "f4f8247f19e8",
+      "kind": "entry",
+      "name": "FlatInbox",
+      "url": "https://flatinbox.com",
+      "category": "email",
+      "parent": null,
+      "desc_en": "Free business email on your own domain: 500 emails sent and 5,000 received a month, 10 GB storage, unlimited team members, addresses and domains. No credit card required.",
+      "desc_zh": "您自己的域名上的免费商业电子邮件：每月发送 500 封邮件和接收 5,000 封邮件，10 GB 存储空间，无限团队成员、地址和域名。无需信用卡。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
+    },
+    {
       "id": "f92536a95008",
       "kind": "entry",
       "name": "forwardemail.net",
@@ -10034,6 +10372,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "af65a7f89aac",
+      "kind": "entry",
+      "name": "Mailpassed DMARC monitoring",
+      "url": "https://mailpassed.com/monitor",
+      "category": "email",
+      "parent": null,
+      "desc_en": "A dashboard that explains DMARC reports in plain English. Free forever for one domain with a 30-day view and 13 months of report history, no credit card required",
+      "desc_zh": "一个用通俗易懂的英语解释 DMARC 报告的仪表板。一个域名永久免费，30 天视图和 13 个月报告历史记录，无需信用卡。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
     },
     {
       "id": "31c36e4c9d9c",
@@ -10328,11 +10679,11 @@
       "url": "https://resend.com",
       "category": "email",
       "parent": null,
-      "desc_en": "Transactional emails API for developers. 3,000 emails/month, 100 emails/day free, one custom domain.",
-      "desc_zh": "面向开发者的事务性电子邮件 API。每月免费 3,000 封邮件，每天 100 封邮件，一个自定义域名。",
+      "desc_en": "Transactional emails API for developers. 3,000 emails/month, 100 emails/day free, three custom domains.",
+      "desc_zh": "开发者的交易邮件 API。每月 3,000 封邮件，每天 100 封邮件免费，3 个自定义域名。",
       "status": "active",
       "first_seen": "2026-10-15",
-      "updated_at": "2026-10-15"
+      "updated_at": "2026-12-11"
     },
     {
       "id": "60147e3f01c5",
@@ -10712,19 +11063,6 @@
       "updated_at": "2026-10-15"
     },
     {
-      "id": "754ddebdaa98",
-      "kind": "entry",
-      "name": "Toggled.dev",
-      "url": "https://www.toggled.dev",
-      "category": "feature-toggles-management-platforms",
-      "parent": null,
-      "desc_en": "Enterprise-ready, scalable multi-regional feature toggles management platform. Free plan up to 10 flags, two environments, unlimited requests. SDK, analytics dashboard, release calendar, Slack notifications, and all other features are included in the endless free plan.",
-      "desc_zh": "面向企业、可扩展的多区域 feature toggle 管理平台。免费套餐最多 10 个 flags、两个环境、请求数不限。SDK、分析仪表盘、发布日历、Slack 通知以及所有其他功能都包含在这个永久的免费套餐中。",
-      "status": "active",
-      "first_seen": "2026-10-15",
-      "updated_at": "2026-10-15"
-    },
-    {
       "id": "d8fc5fde516b",
       "kind": "entry",
       "name": "Befonts",
@@ -11004,11 +11342,11 @@
       "url": "https://forminit.com/",
       "category": "forms",
       "parent": null,
-      "desc_en": "Headless form backend for developers. The free plan allows 100 form submissions per month including file uploads, server-side field validation, email notifications, spam protection and Zapier.",
-      "desc_zh": "面向开发者的无头表单后端。免费计划允许每月 100 次表单提交，包括文件上传、服务端字段验证、邮件通知、垃圾信息防护和 Zapier。",
+      "desc_en": "Headless form backend for websites and apps. The free plan includes 250 submissions per month, file uploads with 100 MB of storage, server-side validation, and spam protection. Classify submissions with AI, track trends with form analytics, and automate notifications through email, Slack, Discord, or webhooks. Conditional workflows, Zapier integration, and CSV export are also included.",
+      "desc_zh": "网站和应用的 Headless 表单后端。免费计划包括每月 250 次提交，100 MB 存储空间的文件上传，服务器端验证和垃圾邮件保护。使用 AI 对提交进行分类，使用表单分析跟踪趋势，并通过电子邮件、Slack、Discord 或 webhook 自动化通知。还包括条件工作流、Zapier 集成和 CSV 导出。",
       "status": "active",
       "first_seen": "2026-10-15",
-      "updated_at": "2026-10-15"
+      "updated_at": "2026-12-11"
     },
     {
       "id": "a7dbbd750f36",
@@ -11022,6 +11360,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "3e3325b80a86",
+      "kind": "entry",
+      "name": "Formkove",
+      "url": "https://formkove.com/",
+      "category": "forms",
+      "parent": null,
+      "desc_en": "Form backend for HTML and JS forms with AI spam filtering, honeypot and Turnstile support, email notifications, CSV exports, and a hosted MCP server. Free tier includes 300 submissions/month plus a 50-submission trial of AI tags, routing, and integrations (Slack, Teams, Discord, Sheets, webhooks, and more).",
+      "desc_zh": "带有 AI 垃圾邮件过滤、蜜罐和 Turnstile 支持、电子邮件通知、CSV 导出和托管 MCP 服务器的 HTML 和 JS 表单后端。免费层级包括每月 300 次提交，外加 50 次提交的 AI 标签、路由和集成试用（Slack、Teams、Discord、Sheets、webhook 等）。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
     },
     {
       "id": "3e13e819e3af",
@@ -11459,11 +11810,11 @@
       "url": "https://evalship.com",
       "category": "generative-ai",
       "parent": null,
-      "desc_en": "Tests, monitors and optimizes every AI call your product makes, and notifies you when one fails. Free for 1 private repo for 2 users, 5,000 events a month, 30 days of history. Free for public repos.",
-      "desc_zh": "测试、监控并优化您的产品发出的每一次 AI 调用，并在调用失败时通知您。免费套餐包含 2 个用户、1 个私有仓库、每月 5,000 个事件和 30 天的历史记录。公共仓库免费。",
+      "desc_en": "Catches issues in your AI prompts and responses: simple monitoring and evals for shipping AI-powered features daily. Free for 1 private repo for 2 users, 250,000 events a month, 30 days of history. Free for public repos.",
+      "desc_zh": "捕获 AI 提示词和响应中的问题：用于每日发布 AI 功能的简单监控和评估。1 个私有仓库 2 个用户免费，每月 250,000 个事件，30 天历史记录。公共仓库免费。",
       "status": "active",
       "first_seen": "2026-11-05",
-      "updated_at": "2026-11-19"
+      "updated_at": "2026-12-11"
     },
     {
       "id": "d154c917e15f",
@@ -12324,6 +12675,19 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "4a417e178dd7",
+      "kind": "entry",
+      "name": "FastHook",
+      "url": "https://www.fasthook.io/",
+      "category": "baas",
+      "parent": null,
+      "desc_en": "Connect your apps to automate tasks. The free plan includes 5,000 credits per month and supports up to 3 active workflows.",
+      "desc_zh": "连接您的应用程序以自动化任务。免费计划包括每月 5,000 积分，并支持最多 3 个活跃工作流。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
+    },
+    {
       "id": "a2a9d3b51cec",
       "kind": "entry",
       "name": "Flutter Flow",
@@ -12785,11 +13149,11 @@
       "url": "https://mirin.com",
       "category": "web-hosting",
       "parent": null,
-      "desc_en": "Website platform for developer-built React, Vue, or Svelte component sites with visual editing, forms, analytics, and global CDN hosting. Free tier includes 1 site with unlimited pages and submissions.",
-      "desc_zh": "面向开发者构建 React、Vue 或 Svelte 组件网站的网站平台，提供可视化编辑、表单、分析和全球 CDN 托管。免费层包含 1 个站点，页面和提交数量不限。",
+      "desc_en": "Website platform and hosting for small businesses with an AI website builder and visual editor. Starts with a free homepage redesign; the free plan includes 1 hosted site on a mymirin.com address, up to 3 pages, visual editing, and 10 AI credits every 30 days with a Made with Mirin credit (no card required).",
+      "desc_zh": "带有 AI 网站构建器和视觉编辑器的小型企业网站平台和托管服务。从免费的主页重新设计开始；免费计划包括在 mymirin.com 地址上托管 1 个网站，最多 3 个页面，视觉编辑，以及每 30 天 10 个 AI 积分，并带有 Made with Mirin 署名（无需信用卡）。",
       "status": "active",
       "first_seen": "2026-10-15",
-      "updated_at": "2026-10-15"
+      "updated_at": "2026-12-11"
     },
     {
       "id": "af304c252130",
@@ -12933,6 +13297,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "b50fc691bb13",
+      "kind": "entry",
+      "name": "Solta",
+      "url": "https://solta.now",
+      "category": "web-hosting",
+      "parent": null,
+      "desc_en": "Solta turns a file into a site with its own link. Paste HTML, drop a folder or a PDF, and share it. The MCP connector lets Claude, ChatGPT and any other AI app that supports MCP publish and update sites for you. The free plan includes 2 live sites, 100 MB of storage and uploads up to 10 MB. Publishing works without an account.",
+      "desc_zh": "Solta 能将文件转换成带有自己链接的网站。粘贴 HTML、拖放文件夹或 PDF，然后分享。MCP 连接器让 Claude、ChatGPT 和任何其他支持 MCP 的 AI 应用为你发布和更新网站。免费计划包含 2 个实时网站、100 MB 存储空间以及最多 10 MB 的上传。发布无需账户。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
     },
     {
       "id": "03ec27e03ca8",
@@ -13245,6 +13622,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "864d8168fb51",
+      "kind": "entry",
+      "name": "Nomadns",
+      "url": "https://nomadns.net",
+      "category": "dns",
+      "parent": null,
+      "desc_en": "Free and open-source DDNS service. 3 subdomains per account, up to 10 device hostnames per subdomain, IPv4/IPv6, HTTPS updates, DNSSEC and ACME DNS-01.",
+      "desc_zh": "免费且开源的 DDNS 服务。每个账户 3 个子域名，每个子域名最多 10 个设备主机名，支持 IPv4/IPv6、HTTPS 更新、DNSSEC 和 ACME DNS-01。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
     },
     {
       "id": "bda776c2f8de",
@@ -14599,6 +14989,19 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "44ede3f0c351",
+      "kind": "entry",
+      "name": "Suggix",
+      "url": "https://www.suggix.com/",
+      "category": "issue-tracking-and-project-management",
+      "parent": null,
+      "desc_en": "Feedback, roadmap, and changelog tool; free plan has unlimited roadmap and changelog features, plus 1 feedback board, 100 feedback posts, 1 admin, and unlimited end users.",
+      "desc_zh": "反馈、路线图和更新日志工具；免费计划拥有无限的路线图和更新日志功能，外加 1 个反馈看板、100 条反馈帖、1 个管理员和无限数量的最终用户。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
+    },
+    {
       "id": "03d39c3d8fb7",
       "kind": "entry",
       "name": "taiga.io",
@@ -14935,6 +15338,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "bb114a11858b",
+      "kind": "entry",
+      "name": "file.cafe",
+      "url": "https://file.cafe/",
+      "category": "storage-and-media-processing",
+      "parent": null,
+      "desc_en": "Free uploads up to 20 GB per file without an account; files are deleted after 7 days, or 30 days with a free account. Open-source CLI for uploading from the terminal or CI.",
+      "desc_zh": "无需账户即可免费上传单个文件，最大 20 GB；文件在 7 天后删除，或使用免费账户在 30 天后删除。开源 CLI，用于从终端或 CI 上传文件。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
     },
     {
       "id": "8423b919e3ca",
@@ -15377,6 +15793,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "dff4d84d8499",
+      "kind": "entry",
+      "name": "Rixl",
+      "url": "https://rixl.com",
+      "category": "storage-and-media-processing",
+      "parent": null,
+      "desc_en": "Video, image, and feed media infrastructure API with adaptive HLS transcoding, automatic optimization, analytics, and multi-language SDKs. Free tier ($0/month) includes 50 GB video storage, 1 GB image storage, up to 3 team members, and 100 API calls/hour.",
+      "desc_zh": "视频、图片和流媒体媒体基础设施 API，支持自适应 HLS 转码、自动优化、分析以及多语言 SDK。免费层级（$0/月）包含 50 GB 视频存储、1 GB 图片存储、最多 3 名团队成员以及每小时 100 次 API 调用。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
     },
     {
       "id": "92911e63bcff",
@@ -16057,15 +16486,15 @@
     {
       "id": "b9e5440be10b",
       "kind": "entry",
-      "name": "IP Geolocation",
+      "name": "IPGeolocation.io",
       "url": "https://ipgeolocation.io/",
       "category": "data-visualization-on-maps",
       "parent": null,
-      "desc_en": "Free DEVELOPER plan available with 30K requests/month.",
-      "desc_zh": "提供免费的 DEVELOPER 计划，每月 30,000 次请求。",
+      "desc_en": "The free Developer plan includes 1,000 API credits per day and allows production and commercial use.",
+      "desc_zh": "免费开发者计划包含每天 1,000 个 API 积分，并允许用于生产和商业用途。",
       "status": "active",
       "first_seen": "2026-10-15",
-      "updated_at": "2026-10-15"
+      "updated_at": "2026-12-11"
     },
     {
       "id": "1145ef68ea87",
@@ -16118,6 +16547,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "66ad513472bf",
+      "kind": "entry",
+      "name": "mapmira.com",
+      "url": "https://mapmira.com/",
+      "category": "data-visualization-on-maps",
+      "parent": null,
+      "desc_en": "Map tiles, geocoding, routing, and map matching APIs. Free each month: 25,000 map loads, 100,000 raw tiles, 30,000 search units, 20,000 routing units, and 10,000 matching units.",
+      "desc_zh": "地图切片、地理编码、路由和地图匹配 API。每月免费额度：25,000 次地图加载、100,000 张原始切片、30,000 次搜索单位、20,000 次路由单位和 10,000 次匹配单位。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
     },
     {
       "id": "105a9a180afa",
@@ -16235,6 +16677,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "4fa8369fb548",
+      "kind": "entry",
+      "name": "WayMatrix",
+      "url": "https://www.waymatrix.io",
+      "category": "data-visualization-on-maps",
+      "parent": null,
+      "desc_en": "Provides travel duration and distance matrices, directions and isochrone API for North America. The free plan covers 25,000 elements a month with no card required.",
+      "desc_zh": "提供北美地区的行程时长和距离矩阵、路线以及等时线 API。免费计划每月覆盖 25,000 个元素，无需信用卡。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
     },
     {
       "id": "7aa2cdee9405",
@@ -16822,6 +17277,19 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "b74e52b6d302",
+      "kind": "entry",
+      "name": "A7s",
+      "url": "https://a7s.ai/",
+      "category": "analytics-events-and-statistics",
+      "parent": null,
+      "desc_en": "Web analytics for the AI agent era with separate human and AI traffic tracking, revenue attribution, GSC SEO radars, and a remote MCP server. Free tier includes 5 sites, 100k monthly human pageviews, unbilled AI traffic and custom events, and forever daily totals.",
+      "desc_zh": "面向 AI 代理时代的网络分析工具，具有独立的人类和 AI 流量追踪、收入归因、GSC SEO 雷达和远程 MCP 服务器。免费层级包含 5 个网站、每月 100k 次人类页面浏览量、未计费的 AI 流量和自定义事件，以及永久每日总计。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
+    },
+    {
       "id": "d500f23a102a",
       "kind": "entry",
       "name": "amplitude.com",
@@ -17095,17 +17563,17 @@
       "updated_at": "2026-10-15"
     },
     {
-      "id": "527e4af248e9",
+      "id": "7628944254bb",
       "kind": "entry",
       "name": "Hotjar",
-      "url": "https://hotjar.com",
+      "url": "https://contentsquare.com/",
       "category": "analytics-events-and-statistics",
       "parent": null,
       "desc_en": "Website Analytics and Reports . Free Plan allows 2000 pageviews/day. One hundred snapshots/day (max capacity: 300). Three snapshot heatmaps can be stored for 365 days. Unlimited Team Members. Also in App and standalone surveys, feedback widgets with screenshots. Free tier allows creating 3 surveys & 3 feedback widgets and collecting 20 responses per month.",
-      "desc_zh": "网站分析与报告。免费版每天允许 2000 次页面浏览量。每天 100 个快照（最大容量：300 个）。三个快照热图可存储 365 天。团队成员数量不限。此外还有应用内及独立调查问卷、带截图的反馈小组件。免费层可创建 3 个调查问卷和 3 个反馈小组件，每月收集 20 条回复。",
+      "desc_zh": "网站分析和报告。免费计划允许每天 2000 次页面浏览量。每天 100 个快照（最大容量：300）。可存储 3 个快照热力图，保存 365 天。无限团队成员。还提供 App 和独立调查、带截图的反馈小部件。免费层级允许创建 3 个调查和 3 个反馈小部件，并每月收集 20 个回复。",
       "status": "active",
-      "first_seen": "2026-10-15",
-      "updated_at": "2026-10-15"
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
     },
     {
       "id": "5310f1d66a63",
@@ -17327,6 +17795,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "54aed05259ce",
+      "kind": "entry",
+      "name": "TruVisits",
+      "url": "https://truvisits.app",
+      "category": "analytics-events-and-statistics",
+      "parent": null,
+      "desc_en": "Privacy-first Web and Product analytics platform, that counts only human visits with bots sorted out, with goals, funnels, journey, errors, and an MCP for AI assistants. Free Plan :Unlimited Sites, 25,000 human pageviews per month, 50,000 for the first 30 days with 6 months of data retention.",
+      "desc_zh": "隐私优先的网络和产品分析平台，仅统计经过过滤的机器人访问的人类访问，包含目标、漏斗、旅程、错误以及 AI 助手的 MCP。免费计划：无限网站，每月 25,000 次人类页面浏览量，前 30 天 50,000 次，数据保留 6 个月。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
     },
     {
       "id": "38a47046253b",
@@ -18577,6 +19058,19 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "13b91f744f14",
+      "kind": "entry",
+      "name": "DeviceView",
+      "url": "https://deviceview.ai",
+      "category": "remote-desktop-tools",
+      "parent": null,
+      "desc_en": "Unattended remote view and control for Android, iOS, Windows, macOS and Linux (including Wayland) devices over peer-to-peer WebRTC, right from the browser, plus automations for self-healing fleets. Free for up to 5 devices.",
+      "desc_zh": "通过点对点 WebRTC，直接从浏览器对 Android、iOS、Windows、macOS 和 Linux（包括 Wayland）设备进行无人值守的远程查看和控制，外加用于自愈机群的自动化功能。免费使用最多 5 个设备。",
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "updated_at": "2026-12-11"
+    },
+    {
       "id": "80893baf2a1b",
       "kind": "entry",
       "name": "get.localhost.direct",
@@ -18731,6 +19225,84 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "2be499a8b426",
+      "kind": "entry",
+      "name": "TemplateFox",
+      "url": "https://pdftemplateapi.com",
+      "category": "apis-data-and-ml",
+      "parent": null,
+      "desc_en": "PDF generation API with a visual template editor, dynamic data merging, and SDKs for 7 languages. Free plan includes 60 PDFs/month and 3 templates.",
+      "desc_zh": "PDF 生成 API，带可视化模板编辑器、动态数据合并以及 7 种语言的 SDK。免费套餐包含每月 60 个 PDF 和 3 个模板。",
+      "status": "removed",
+      "first_seen": "2026-10-15",
+      "updated_at": "2026-12-11"
+    },
+    {
+      "id": "413edd8374cd",
+      "kind": "entry",
+      "name": "Solo",
+      "url": "https://soloist.ai",
+      "category": "cms",
+      "parent": null,
+      "desc_en": "Free AI website creator from Mozilla, create a beautiful website for your business from a few simple inputs. Free custom domain, no credit card needed.",
+      "desc_zh": "来自 Mozilla 的免费 AI 网站创建工具，只需几个简单的输入即可为你的业务创建漂亮的网站。免费自定义域名，无需信用卡。",
+      "status": "removed",
+      "first_seen": "2026-10-15",
+      "updated_at": "2026-12-11"
+    },
+    {
+      "id": "274a02e71ff9",
+      "kind": "entry",
+      "name": "SonarQube Cloud",
+      "url": "https://sonarsouce.com",
+      "category": "code-quality",
+      "parent": null,
+      "desc_en": "Automated source code analysis for Java, JavaScript, C/C++, C#, VB.NET, PHP, Objective-C, Swift, Python, Groovy and even more languages, free for Open Source",
+      "desc_zh": "针对 Java、JavaScript、C/C++、C#、VB.NET、PHP、Objective-C、Swift、Python、Groovy 以及更多语言的自动化源代码分析，开源免费。",
+      "status": "removed",
+      "first_seen": "2026-11-16",
+      "updated_at": "2026-12-11"
+    },
+    {
+      "id": "4d640338e624",
+      "kind": "entry",
+      "name": "Buttondown",
+      "url": "https://buttondown.email/",
+      "category": "email",
+      "parent": null,
+      "desc_en": "Newsletter service. Up to 100 subscribers free",
+      "desc_zh": "Newsletter 服务。最多 100 位订阅者免费。",
+      "status": "removed",
+      "first_seen": "2026-10-15",
+      "updated_at": "2026-12-11"
+    },
+    {
+      "id": "754ddebdaa98",
+      "kind": "entry",
+      "name": "Toggled.dev",
+      "url": "https://www.toggled.dev",
+      "category": "feature-toggles-management-platforms",
+      "parent": null,
+      "desc_en": "Enterprise-ready, scalable multi-regional feature toggles management platform. Free plan up to 10 flags, two environments, unlimited requests. SDK, analytics dashboard, release calendar, Slack notifications, and all other features are included in the endless free plan.",
+      "desc_zh": "面向企业、可扩展的多区域 feature toggle 管理平台。免费套餐最多 10 个 flags、两个环境、请求数不限。SDK、分析仪表盘、发布日历、Slack 通知以及所有其他功能都包含在这个永久的免费套餐中。",
+      "status": "removed",
+      "first_seen": "2026-10-15",
+      "updated_at": "2026-12-11"
+    },
+    {
+      "id": "527e4af248e9",
+      "kind": "entry",
+      "name": "Hotjar",
+      "url": "https://hotjar.com",
+      "category": "analytics-events-and-statistics",
+      "parent": null,
+      "desc_en": "Website Analytics and Reports . Free Plan allows 2000 pageviews/day. One hundred snapshots/day (max capacity: 300). Three snapshot heatmaps can be stored for 365 days. Unlimited Team Members. Also in App and standalone surveys, feedback widgets with screenshots. Free tier allows creating 3 surveys & 3 feedback widgets and collecting 20 responses per month.",
+      "desc_zh": "网站分析与报告。免费版每天允许 2000 次页面浏览量。每天 100 个快照（最大容量：300 个）。三个快照热图可存储 365 天。团队成员数量不限。此外还有应用内及独立调查问卷、带截图的反馈小组件。免费层可创建 3 个调查问卷和 3 个反馈小组件，每月收集 20 条回复。",
+      "status": "removed",
+      "first_seen": "2026-10-15",
+      "updated_at": "2026-12-11"
     },
     {
       "id": "25c925c09c65",
