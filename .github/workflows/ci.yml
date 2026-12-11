@@ -10,10 +10,11 @@ on:
 
 permissions:
   contents: read
+  pull-requests: read
   statuses: write
 
 concurrency:
-  group: ci-${{ github.event_name == 'workflow_run' && github.event.workflow_run.head_sha || github.ref }}
+  group: ci-${{ github.event_name == 'workflow_run' && github.event.workflow_run.id || github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -22,13 +23,28 @@ jobs:
       github.event_name != 'workflow_run' ||
       github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
+    outputs:
+      head_sha: ${{ steps.resolve.outputs.head_sha }}
     steps:
+      - name: 解析 Daily Sync PR head
+        id: resolve
+        if: github.event_name == 'workflow_run'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          sha=$(gh pr list --repo "$GITHUB_REPOSITORY" --head automation/daily-sync --state open --json headRefOid --jq '.[0].headRefOid // empty')
+          if [ -z "$sha" ]; then
+            echo "未找到开放的 Daily Sync PR" >&2
+            exit 1
+          fi
+          echo "head_sha=$sha" >> "$GITHUB_OUTPUT"
+
       # action 一律 pin 到完整 commit SHA + 版本注释（CodeQL actions/unpinned-tag）：
       # tag 可被强制推送，SHA 不可变；Dependabot 的 github-actions ecosystem
       # 会跟着新发布更新 SHA，不会烂在旧版本。
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          ref: ${{ github.event.workflow_run.head_sha || github.ref }}
+          ref: ${{ steps.resolve.outputs.head_sha || github.event.workflow_run.head_sha || github.ref }}
 
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
 
@@ -76,7 +92,7 @@ jobs:
       - name: 上报 Daily Sync 必需状态
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+          HEAD_SHA: ${{ needs.check.outputs.head_sha }}
           RESULT: ${{ needs.check.result }}
           TARGET_URL: ${{ github.server_url }}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}
         run: |
