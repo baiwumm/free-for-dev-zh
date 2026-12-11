@@ -108,14 +108,15 @@
 
 ## DS-8 流水线与调度
 
-固定顺序，任一步失败即中止、保持上一个完好状态（幂等）。`sync.mjs` 止于原子写回，`commit` 由 `daily-sync.yml` 完成，上线交给 EdgeOne Pages 的 Git 构建：
+固定顺序，任一步失败即中止、保持上一个完好状态（幂等）。`sync.mjs` 止于原子写回，`daily-sync.yml` 负责提交到自动化分支、创建或更新 PR；CI 的 `check` 通过后由 GitHub auto-merge 合并到 `main`，上线交给 EdgeOne Pages 的 Git 构建：
 
 ```
 fetch → parse → ID 唯一性/分类校验 → diff → merge → overrides → guard → translate → 原子写回   # sync.mjs
-commit → push → EdgeOne Pages 重新构建上线                                                     # daily-sync.yml + Pages Git 集成
+commit → push automation/daily-sync → PR → 显式触发 CI check → auto-merge main → Pages 构建上线
 ```
 
-- 调度：GitHub Actions cron，UTC 21:23（北京时间次日 05:23）；`daily-sync.yml` 在写回后提交 `data/` 并 push，push 到 main 由 EdgeOne Pages 触发构建（bot 提交同样会触发，见 04 触发链说明）。上游无变化时自动跳过提交，也就不会产生新构建。
+- 调度：GitHub Actions cron，UTC 21:23（北京时间次日 05:23）；`daily-sync.yml` 在写回后提交 `data/` 到固定分支 `automation/daily-sync`，创建或更新 PR，显式触发 `ci.yml` 并启用 auto-merge。CI 通过后自动 squash 合并到 `main`，由 EdgeOne Pages 触发构建。上游无变化时自动跳过提交，也就不会产生新构建。
+- 自动合并：默认 `GITHUB_TOKEN` 推送不会触发 `pull_request` 工作流，因此 Daily Sync 在 push 后通过 `workflow_dispatch` 显式运行 `ci.yml`；`check` 失败时 PR 保持打开、`main` 不变，下次同步会更新同一个 PR 并重新触发 CI。
 - 调试参数：`node scripts/sync.mjs` 支持 `--dry-run`（不写盘）、`--verbose`（逐分类计数）、`--no-translate`、`--limit N`、`--readme <本地文件>`（离线跑）。
 - 原子写回：翻译结果先写临时文件，全部校验通过后才替换 `data/entries.json`，中途失败不留半成品。
 - 失败通知：Actions 失败邮件（默认启用）；企业微信机器人每日摘要（新增 X 条 / 更新 Y 条 / 失败告警）为规划项，尚未接线。
