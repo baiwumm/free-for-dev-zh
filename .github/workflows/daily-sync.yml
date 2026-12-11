@@ -1,8 +1,7 @@
 name: Daily Sync
 
-# 每日自动同步上游清单：拉取 → 解析 → 守卫 → 增量翻译 → 提交 data/。
-# 上线交给腾讯云 EdgeOne Pages 的 Git 集成：push 到 main（含本 workflow 的 bot 提交）
-# 会自动触发重新构建部署，因此这里不再需要部署 job。
+# 每日自动同步上游清单：拉取 → 解析 → 守卫 → 增量翻译 → 自动化分支 PR。
+# CI check 通过后 auto-merge 到 main，再由 EdgeOne Pages 的 Git 集成构建上线。
 
 on:
   schedule:
@@ -16,6 +15,8 @@ on:
 
 permissions:
   contents: write
+  pull-requests: write
+  actions: write
 
 concurrency:
   group: daily-sync
@@ -54,14 +55,46 @@ jobs:
           LLM_BATCH: '40'
         run: node scripts/sync.mjs
 
-      - name: 提交数据变更
+      - name: 创建或更新同步 PR
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SYNC_BRANCH: automation/daily-sync
         run: |
+          if git diff --quiet -- data/; then
+            echo "上游无变化，跳过提交（不会创建 PR 或触发部署）"
+            exit 0
+          fi
+
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet -- data/; then
-            echo "上游无变化，跳过提交（EdgeOne Pages 也不会重新构建）"
+          git switch -c "$SYNC_BRANCH"
+          git add data/entries.json data/categories.json data/overrides.json
+          git commit -m "chore(data): 每日自动同步 $(date -u +%Y-%m-%d)"
+
+          # 固定分支可能已有未合并 PR；先取远端引用，再安全地强制更新。
+          git fetch origin "$SYNC_BRANCH" || true
+          git push --force-with-lease origin "$SYNC_BRANCH"
+
+          title="chore(data): 每日自动同步 $(date -u +%Y-%m-%d)"
+          body=$(cat <<EOF
+          自动同步上游 free-for-dev 清单。
+
+          - 数据文件：data/entries.json
+          - 触发运行：${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}
+          - 合并方式：CI check 通过后 auto-merge（squash）
+          EOF
+          )
+
+          pr_url=$(gh pr list --head "$SYNC_BRANCH" --state open --json url --jq '.[0].url // empty')
+          if [ -z "$pr_url" ]; then
+            pr_url=$(gh pr create --base main --head "$SYNC_BRANCH" --title "$title" --body "$body")
           else
-            git add data/entries.json data/categories.json data/overrides.json
-            git commit -m "chore(data): 每日自动同步 $(date -u +%Y-%m-%d)"
-            git push
+            gh pr edit "$pr_url" --title "$title" --body "$body"
           fi
+
+          # GITHUB_TOKEN 推送不会触发 pull_request 工作流，显式 dispatch CI。
+          gh workflow run ci.yml --ref "$SYNC_BRANCH"
+          if [ "$(gh pr view "$pr_url" --json autoMergeRequest --jq '.autoMergeRequest == null')" = "true" ]; then
+            gh pr merge --auto --squash "$pr_url"
+          fi
+          echo "已创建或更新 PR，并启用 auto-merge：$pr_url"

@@ -46,8 +46,8 @@ free-for-dev-zh/
 ├── .agents/skills/        # 项目级 AI 技能：frontend-design · vercel-react-best-practices（skills-lock.json 锁定版本）
 ├── AGENTS.md              # AI 与开发协作约定（包管理 / 命令 / 硬性约束）
 ├── .github/workflows/
-│   ├── ci.yml             # Biome + 单测 + build + out/ 产物断言
-│   └── daily-sync.yml     # 每日同步（cron UTC 21:23）→ commit data/（push 触发 Pages 构建）
+│   ├── ci.yml             # Biome + 单测 + build + out/ 产物断言（PR / push main / 手动）
+│   └── daily-sync.yml     # 每日同步（cron UTC 21:23）→ automation 分支 PR → CI → auto-merge main
 ├── biome.json             # 仅检查 src/scripts/test 代码（includes 白名单，不碰 500KB+ 数据 JSON）
 ├── pnpm-workspace.yaml    # pnpm 12：minimumReleaseAge 放开（依赖均无需安装脚本）
 ├── NOTICE.md              # 上游署名、翻译免责声明（合规落点，见 05）
@@ -104,15 +104,15 @@ export default nextConfig
 
 | 工作流 | 触发 | 动作 |
 |---|---|---|
-| `ci.yml` | PR / push main | Biome 检查 + `node --test` + `pnpm audit:data --strict` 数据质量门禁 + `pnpm build` + `out/` 产物断言（首页 / 404 / llms.txt / llms-full.txt / 搜索索引条数） |
+| `ci.yml` | PR / push main / 手动 | Biome 检查 + `node --test` + `pnpm audit:data --strict` 数据质量门禁 + `pnpm build` + `out/` 产物断言（首页 / 404 / llms.txt / llms-full.txt / 搜索索引条数）；手动触发用于 Daily Sync 的机器人 PR |
 | `codeql.yml` | PR / push main（限 src、scripts、workflows、依赖清单）+ 每周一 | CodeQL 静态分析（`actions` + `javascript-typescript`，security-extended，`build-mode: none`），结果进 Security → Code scanning alerts；**不**设为 required check（告警不阻塞合并） |
-| `daily-sync.yml` | cron UTC 21:23（北京 05:23）+ 手动 | `node --test` → `node scripts/sync.mjs`（含增量翻译）→ 有变更才 commit `data/` 并 push；无变更自动跳过提交 |
+| `daily-sync.yml` | cron UTC 21:23（北京 05:23）+ 手动 | `node --test` → `node scripts/sync.mjs`（含增量翻译）→ 有变更才提交到 `automation/daily-sync`、创建或更新 PR、显式触发 CI 并启用 auto-merge；无变更自动跳过 |
 
 发布不在 GitHub Actions 里：EdgeOne Pages 的 Git 集成监听仓库，push 到 Production Branch（`main`）即重新构建 `out/` 并上线。迁移后只剩上面两个工作流（原 `deploy.yml` 已删除）。
 
 **Actions 运行时**：各 action 均已使用 Node.js 24 原生运行时版本（`actions/checkout@v6`、`actions/setup-node@v6`、`pnpm/action-setup@v6`，2026-10-16 升级），不再产生 Node20 弃用告警（runner 自 2026-06-16 起默认 Node24，2026-09-23 移除 Node20）。`pnpm/action-setup@v6` 支持 pnpm 12 且版本仍由 `package.json` 的 `packageManager` 字段解析，无需在 workflow 里显式传版本；`actions/setup-node@v6` 的 `cache: pnpm` 显式配置不受其「自动缓存仅限 npm」变更影响。
 
-**触发链注意**：默认 `GITHUB_TOKEN` 的提交不会触发其他 GitHub Actions workflow（GitHub 平台防递归），但 **会** 触发 Pages 这类外部 GitHub App 的仓库事件——2026-11-02 实测：daily-sync 于 00:53 UTC 提交并 push，Pages 于 02:37 UTC 产出新构建（构建队列有排队延迟，每日同步内容上线通常滞后 1–2 小时，不是故障）。因此原先为绕开防递归而设计的 `workflow_call` 直调部署已无必要，daily-sync 只负责提交数据；`permissions: contents: write` 仍需保留才能 push。Pages 侧构建参数（Node / pnpm 版本、构建命令、输出目录）以控制台为准，仓库不再维护部署 job。
+**触发链注意**：默认 `GITHUB_TOKEN` 的提交不会触发其他 GitHub Actions workflow（GitHub 平台防递归），但 **会** 触发 Pages 这类外部 GitHub App 的仓库事件。Daily Sync 因此不再直推 `main`，而是推送到 `automation/daily-sync` 并创建 PR；由于机器人 PR 的 `pull_request` 事件同样可能被 `GITHUB_TOKEN` 抑制，工作流会显式 `gh workflow run ci.yml --ref automation/daily-sync`，让 `check` 跑在 PR  head 提交上。CI 通过后 auto-merge 合并到 `main`，Pages 由合并后的 main push 触发构建。`permissions` 需要 `contents: write`、`pull-requests: write` 与 `actions: write`。Pages 侧构建参数（Node / pnpm 版本、构建命令、输出目录）以控制台为准，仓库不再维护部署 job。
 
 Secrets：只剩 `LLM_API_KEY`（翻译；`LLM_BASE_URL`/`LLM_MODEL`/`LLM_MODEL_FALLBACK`/`LLM_BATCH`/`LLM_THINKING` 在 workflow env 中可调，默认智谱 GLM-4.7-Flash 主模型 + GLM-4.5-Flash 免费备份、关闭思考模式；首翻补量可经 workflow_dispatch 传 `model` 临时覆盖为付费 GLM-5.3-Flash），存于仓库 Actions secrets。迁移后 `CLOUDFLARE_API_TOKEN`（及可选的 `CLOUDFLARE_ACCOUNT_ID`）已无用途，应在仓库 Settings 里删除并在 Cloudflare 侧吊销。上游数据无凭据依赖。未配置 `LLM_API_KEY` 时同步照常运行，仅跳过翻译（`desc_zh` 置 `null`，站点降级展示英文原文并标注「未翻译」）。
 
@@ -120,7 +120,7 @@ Secrets：只剩 `LLM_API_KEY`（翻译；`LLM_BASE_URL`/`LLM_MODEL`/`LLM_MODEL_
 
 | 项 | 状态 | 说明 |
 |---|---|---|
-| `main` 规则集 | 已启用 | 禁删除 / 禁 force-push；required status checks 为 CI 的 `check`（PR 合入门禁；daily-sync 的 bot 直推 main 不受状态检查约束，平台惯例如此）；owner 账号 `always` 绕过 |
+| `main` 规则集 | 已启用 | 禁删除 / 禁 force-push；required status checks 为 CI 的 `check`。Daily Sync 走 PR + auto-merge，不直推 `main`；owner 账号 `always` 绕过 |
 | Dependabot（依赖版本） | 已启用 | `.github/dependabot.yml`：npm 与 github-actions 两个 ecosystem，每周一 09:00（Asia/Shanghai）；minor/patch 分组、major 单独成 PR（静态导出对大版本敏感，逐个评估） |
 | Dependabot auto-merge | 已启用 | `.github/dependabot-auto-merge.yml`：只打开 GitHub 原生 auto-merge（squash），合并时机仍由规则集的 required checks 决定，CI 不过不会合 |
 | 依赖漏洞告警 + 自动修复 | 已启用 | 仓库 Settings → Code security；依赖漏洞会开 PR |
