@@ -112,11 +112,11 @@
 
 ```
 fetch → parse → ID 唯一性/分类校验 → diff → merge → overrides → guard → translate → 原子写回   # sync.mjs
-commit → push automation/daily-sync → PR → 显式触发 CI check → auto-merge main → Pages 构建上线
+commit → push automation/daily-sync → PR → workflow_run 触发 CI → 上报 check 状态 → auto-merge main → Pages 构建上线
 ```
 
-- 调度：GitHub Actions cron，UTC 21:23（北京时间次日 05:23）；`daily-sync.yml` 在写回后提交 `data/` 到固定分支 `automation/daily-sync`，创建或更新 PR，显式触发 `ci.yml` 并启用 auto-merge。CI 通过后自动 squash 合并到 `main`，由 EdgeOne Pages 触发构建。上游无变化时自动跳过提交，也就不会产生新构建。
-- 自动合并：默认 `GITHUB_TOKEN` 推送不会触发 `pull_request` 工作流，因此 Daily Sync 在 push 后通过 `workflow_dispatch` 显式运行 `ci.yml`；`check` 失败时 PR 保持打开、`main` 不变，下次同步会更新同一个 PR 并重新触发 CI。
+- 调度：GitHub Actions cron，UTC 21:23（北京时间次日 05:23）；`daily-sync.yml` 在写回后提交 `data/` 到固定分支 `automation/daily-sync`，创建或更新 PR 并启用 auto-merge。Daily Sync 完成后，`ci.yml` 的 `workflow_run` 触发器在 PR head 提交上运行检查，并显式上报 `check` 提交状态；CI 通过后自动 squash 合并到 `main`，由 EdgeOne Pages 触发构建。上游无变化时自动跳过提交，也就不会产生新构建。
+- 自动合并：默认 `GITHUB_TOKEN` 推送不会触发 `pull_request` 工作流，且 `workflow_dispatch` 的检查不会计入 PR 门禁，因此采用 `workflow_run` 运行 CI，并向 PR head SHA 提交名为 `check` 的状态。`check` 失败时 PR 保持打开、`main` 不变，下次同步会更新同一个 PR 并重新运行检查。
 - 调试参数：`node scripts/sync.mjs` 支持 `--dry-run`（不写盘）、`--verbose`（逐分类计数）、`--no-translate`、`--limit N`、`--readme <本地文件>`（离线跑）。
 - 原子写回：翻译结果先写临时文件，全部校验通过后才替换 `data/entries.json`，中途失败不留半成品。
 - 失败通知：Actions 失败邮件（默认启用）；企业微信机器人每日摘要（新增 X 条 / 更新 Y 条 / 失败告警）为规划项，尚未接线。
