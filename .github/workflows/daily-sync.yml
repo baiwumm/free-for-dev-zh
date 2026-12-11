@@ -16,7 +16,6 @@ on:
 permissions:
   contents: write
   pull-requests: write
-  actions: write
 
 concurrency:
   group: daily-sync
@@ -92,8 +91,7 @@ jobs:
             gh pr edit "$pr_url" --title "$title" --body "$body"
           fi
 
-          # GITHUB_TOKEN 推送不会触发 pull_request 工作流，显式 dispatch CI。
-          gh workflow run ci.yml --ref "$SYNC_BRANCH"
+          # Daily Sync 完成后由 ci.yml 的 workflow_run 触发检查并上报 check 状态。
           if [ "$(gh pr view "$pr_url" --json autoMergeRequest --jq '.autoMergeRequest == null')" = "true" ]; then
             gh pr merge --auto --squash "$pr_url"
           fi
