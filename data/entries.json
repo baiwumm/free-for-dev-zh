@@ -1,18 +1,18 @@
 {
   "meta": {
-    "synced_at": "2026-12-11T08:24:19.558Z",
+    "synced_at": "2026-12-12T11:15:05.069Z",
     "upstream": {
       "url": "https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md",
-      "commit_sha": "90a8de3245d5aad16481b3738378441c58693382",
-      "commit_date": "2026-12-10T15:37:26Z"
+      "commit_sha": "02175412c97c0d777884cdfe9b96fbfe29ad5d86",
+      "commit_date": "2026-12-11T19:48:38Z"
     },
     "counts": {
       "categories": 57,
-      "active": 1460,
+      "active": 1461,
       "removed": 87,
-      "entries": 1438,
+      "entries": 1439,
       "notes": 22,
-      "translated": 1454
+      "translated": 1455
     }
   },
   "categories": [
@@ -3965,6 +3965,19 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "1aeaa4444648",
+      "kind": "entry",
+      "name": "Ravenstash",
+      "url": "https://ravenstash.com",
+      "category": "artifact-repos",
+      "parent": null,
+      "desc_en": "Private registry for PyPI, npm, Maven, Docker images, and Helm charts, with a protected mirror that blocks known malware and holds back brand-new public releases. Free plan: 1 repository, 1 GB storage, 5,000 artifact reads/month, and unlimited bandwidth for individual developers.",
+      "desc_zh": "用于 PyPI、npm、Maven、Docker 镜像和 Helm 图表的私有仓库，配备受保护的镜像，可拦截已知恶意软件并推迟发布全新的公开版本。免费计划：1 个仓库、1 GB 存储空间、每月 5,000 次制品读取次数，以及个人开发者的无限带宽。",
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "updated_at": "2026-12-12"
+    },
+    {
       "id": "cdde4da781d9",
       "kind": "entry",
       "name": "RepoFlow",
@@ -4725,11 +4738,11 @@
       "url": "https://specgit.com/",
       "category": "tools-for-teams-and-collaboration",
       "parent": null,
-      "desc_en": "Visual editor with real-time collaboration rooms so your whole team and their agents can write docs, specs, and boards right beside the code in GitHub, across browser, Obsidian, and MCP. Connects editing, inline comments, approvals, and publishing to how GitHub works natively, via commits, review threads, and merges, saving only what you changed. Free for 1 repository with unlimited collaborators, live editing, and draft commits, plus 5 publishes to main/month.",
-      "desc_zh": "带有实时协作室的视觉编辑器，以便您的整个团队及其代理可以在 GitHub 代码旁边、跨浏览器、Obsidian 和 MCP 中编写文档、规格和看板。通过提交、审查线程和合并，将编辑、内联评论、审批和发布连接到 GitHub 的原生工作方式，仅保存您更改的内容。1 个仓库免费，无限协作者、实时编辑和草稿提交，外加每月 5 次发布到主分支。",
+      "desc_en": "Visual editor with real-time collaboration rooms so your whole team and their agents can write docs, specs, and boards right beside the code in GitHub, across browser, Obsidian, and MCP. Connects editing, inline comments, approvals, and publishing to how GitHub works natively, via commits, review threads, and merges, saving only what you changed. Free for 1 repository with unlimited collaborators, live editing, and draft commits, plus 5 publishes to main/week.",
+      "desc_zh": "具有实时协作房间的可视化编辑器，让您整个团队及其代理可以在 GitHub 中、浏览器、Obsidian 和 MCP 中直接在代码旁边编写文档、规范和看板。通过提交、审查线程和合并，将编辑、内联评论、审批和发布与 GitHub 的原生工作方式连接起来，仅保存您更改的内容。1 个仓库免费，支持无限协作者、实时编辑和草稿提交，每周可向主分支发布 5 次。",
       "status": "active",
       "first_seen": "2026-12-11",
-      "updated_at": "2026-12-11"
+      "updated_at": "2026-12-12"
     },
     {
       "id": "0e222cbee73c",
