@@ -1,18 +1,18 @@
 {
   "meta": {
-    "synced_at": "2026-12-12T11:15:05.069Z",
+    "synced_at": "2026-12-13T09:10:11.261Z",
     "upstream": {
       "url": "https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md",
-      "commit_sha": "02175412c97c0d777884cdfe9b96fbfe29ad5d86",
-      "commit_date": "2026-12-11T19:48:38Z"
+      "commit_sha": "c2c5233545599ffdfd98840bc1c126c76a4804b3",
+      "commit_date": "2026-12-13T06:42:36Z"
     },
     "counts": {
       "categories": 57,
-      "active": 1461,
-      "removed": 87,
-      "entries": 1439,
+      "active": 1462,
+      "removed": 88,
+      "entries": 1440,
       "notes": 22,
-      "translated": 1455
+      "translated": 1456
     }
   },
   "categories": [
@@ -15938,6 +15938,19 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "5a499d064f7d",
+      "kind": "entry",
+      "name": "app.page",
+      "url": "https://app.page",
+      "category": "design-and-ui",
+      "parent": null,
+      "desc_en": "A website builder for landing, support and privacy pages that app stores ask for. Free for 1 app, and includes access to all themes, multi-language support, free subdomain with a small app.page badge and hosting. It also has a free screenshot generator with no account needed.",
+      "desc_zh": "一个用于构建落地页、支持页和隐私页的网站构建器，应用商店会要求提供这些页面。1 个应用免费，包含访问所有主题、多语言支持、带有小 app.page 标识的免费子域名以及托管服务。它还拥有无需注册的免费截图生成器。",
+      "status": "active",
+      "first_seen": "2026-12-13",
+      "updated_at": "2026-12-13"
+    },
+    {
       "id": "70d97443e4cd",
       "kind": "entry",
       "name": "Beste",
@@ -16575,6 +16588,19 @@
       "updated_at": "2026-12-11"
     },
     {
+      "id": "037b591ccdbd",
+      "kind": "entry",
+      "name": "mapricot.com",
+      "url": "https://mapricot.com/",
+      "category": "data-visualization-on-maps",
+      "parent": null,
+      "desc_en": "Free map tiles, plus geocoding, places, routing, and IP lookup APIs. 250,000 free requests every 30 days.",
+      "desc_zh": "免费地图切片，以及地理编码、地点、路线规划和 IP 查询 API。每 30 天 250,000 次免费请求。",
+      "status": "active",
+      "first_seen": "2026-12-13",
+      "updated_at": "2026-12-13"
+    },
+    {
       "id": "105a9a180afa",
       "kind": "entry",
       "name": "maps.stamen.com",
@@ -17155,19 +17181,6 @@
       "parent": null,
       "desc_en": "Online development environment for PHP",
       "desc_zh": "面向 PHP 的在线开发环境。",
-      "status": "active",
-      "first_seen": "2026-10-15",
-      "updated_at": "2026-10-15"
-    },
-    {
-      "id": "191969f16037",
-      "kind": "entry",
-      "name": "Replit",
-      "url": "https://replit.com/",
-      "category": "ide-and-code-editing",
-      "parent": null,
-      "desc_en": "A cloud coding environment for various program languages.",
-      "desc_zh": "支持多种编程语言的云端编码环境。",
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
@@ -19238,6 +19251,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "191969f16037",
+      "kind": "entry",
+      "name": "Replit",
+      "url": "https://replit.com/",
+      "category": "ide-and-code-editing",
+      "parent": null,
+      "desc_en": "A cloud coding environment for various program languages.",
+      "desc_zh": "支持多种编程语言的云端编码环境。",
+      "status": "removed",
+      "first_seen": "2026-10-15",
+      "updated_at": "2026-12-13"
     },
     {
       "id": "2be499a8b426",
