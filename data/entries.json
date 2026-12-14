@@ -1,18 +1,18 @@
 {
   "meta": {
-    "synced_at": "2026-12-13T09:10:11.261Z",
+    "synced_at": "2026-12-14T09:33:22.720Z",
     "upstream": {
       "url": "https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md",
-      "commit_sha": "c2c5233545599ffdfd98840bc1c126c76a4804b3",
-      "commit_date": "2026-12-13T06:42:36Z"
+      "commit_sha": "8a48cafae538f9c027381f5763f5fd1981f849a5",
+      "commit_date": "2026-12-14T09:32:41Z"
     },
     "counts": {
       "categories": 57,
-      "active": 1462,
+      "active": 1463,
       "removed": 88,
-      "entries": 1440,
+      "entries": 1441,
       "notes": 22,
-      "translated": 1456
+      "translated": 1457
     }
   },
   "categories": [
@@ -3261,6 +3261,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "0a79512123d1",
+      "kind": "entry",
+      "name": "OpenFingerprint",
+      "url": "https://openfingerprint.com",
+      "category": "apis-data-and-ml",
+      "parent": null,
+      "desc_en": "Open source browser fingerprinting and signup abuse checks, server side included. Self-host it or use the hosted API. 500 unique visitors/month free.",
+      "desc_zh": "开源浏览器指纹识别和注册滥用检测，包含服务器端功能。可自行托管或使用托管 API。每月免费 500 名独立访客。",
+      "status": "active",
+      "first_seen": "2026-12-14",
+      "updated_at": "2026-12-14"
     },
     {
       "id": "1052a6e44946",
