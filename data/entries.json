@@ -1,18 +1,18 @@
 {
   "meta": {
-    "synced_at": "2026-12-14T09:33:22.720Z",
+    "synced_at": "2026-12-16T09:31:17.904Z",
     "upstream": {
       "url": "https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md",
-      "commit_sha": "8a48cafae538f9c027381f5763f5fd1981f849a5",
-      "commit_date": "2026-12-14T09:32:41Z"
+      "commit_sha": "01badaa2e09f0429911aeb241a9714544f5b2873",
+      "commit_date": "2026-12-16T02:22:51Z"
     },
     "counts": {
       "categories": 57,
-      "active": 1463,
+      "active": 1473,
       "removed": 88,
-      "entries": 1441,
+      "entries": 1451,
       "notes": 22,
-      "translated": 1457
+      "translated": 1467
     }
   },
   "categories": [
@@ -3289,6 +3289,19 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "edcefff84b0a",
+      "kind": "entry",
+      "name": "ogcut",
+      "url": "https://ogcut.rjdp.space",
+      "category": "apis-data-and-ml",
+      "parent": null,
+      "desc_en": "Screenshots and Open Graph images from a URL. 100 renders a month free, and cached repeats do not count.",
+      "desc_zh": "从 URL 获取截图和 Open Graph 图片。每月 100 次免费渲染，缓存重复项不计入。",
+      "status": "active",
+      "first_seen": "2026-12-16",
+      "updated_at": "2026-12-16"
+    },
+    {
       "id": "c956fbadc382",
       "kind": "entry",
       "name": "Parseur",
@@ -6095,6 +6108,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "bfa1e723e2fa",
+      "kind": "entry",
+      "name": "defectly.ai",
+      "url": "https://defectly.ai",
+      "category": "testing",
+      "parent": null,
+      "desc_en": "AI browser tester for staging or any lower environment, which you own and pull request preview deployments, with a pass/fail check on the commit and a GitHub issue per bug. Public repositories scan free; private repositories start with free welcome credits.",
+      "desc_zh": "用于预发布或任何你拥有的低环境的 AI 浏览器测试器，支持拉取请求预览部署，并在提交时进行通过/失败检查，每个 Bug 生成一个 GitHub issue。公共仓库扫描免费；私有仓库从免费欢迎积分开始。",
+      "status": "active",
+      "first_seen": "2026-12-16",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "96aacd4735ed",
@@ -9275,11 +9301,11 @@
       "url": "https://www.bugsink.com/",
       "category": "crash-and-exception-handling",
       "parent": null,
-      "desc_en": "Error-tracking with Sentry-SDK compatibility. Free for up to 5,000 errors/month, or unlimited use when self-hosted.",
-      "desc_zh": "具有Sentry-SDK兼容性的错误追踪。每月最多5,000个错误免费，或自托管时无限使用。",
+      "desc_en": "Error tracking with Sentry SDKs. Free hosted plan for one user and up to 15,000 incoming errors/month. Also free to self-host.",
+      "desc_zh": "带有 Sentry SDKs 的错误追踪。免费托管计划供一个用户使用，每月最多 15,000 个传入错误。也支持免费自托管。",
       "status": "active",
       "first_seen": "2026-10-15",
-      "updated_at": "2026-10-15"
+      "updated_at": "2026-12-16"
     },
     {
       "id": "ffe5f1e068d0",
@@ -9750,6 +9776,19 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "8ead8d4486f3",
+      "kind": "entry",
+      "name": "Ralue",
+      "url": "https://ralue.app",
+      "category": "education-and-career-development",
+      "parent": null,
+      "desc_en": "Centralized career profile syncing LinkedIn, GitHub, Credly, WordPress, and Jira, with per-job resume branching, AI job matching, document-editing assistant, cover letters, and a document-engine-based PDF/Word exporter (no canvas). Free tier includes 1 watermark-free active resume, 5 templates, and AI credits.",
+      "desc_zh": "集中式职业档案同步 LinkedIn、GitHub、Credly、WordPress 和 Jira，支持按职位分支简历、AI 职位匹配、文档编辑助手、求职信以及基于文档引擎的 PDF/Word 导出器（无 canvas）。免费层级包含 1 个无水印活跃简历、5 个模板和 AI 积分。",
+      "status": "active",
+      "first_seen": "2026-12-16",
+      "updated_at": "2026-12-16"
+    },
+    {
       "id": "f06a22bfc1f7",
       "kind": "entry",
       "name": "Reactive Resume",
@@ -9956,6 +9995,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "17b69014af98",
+      "kind": "entry",
+      "name": "automasend",
+      "url": "https://automasend.com",
+      "category": "email",
+      "parent": null,
+      "desc_en": "Custom domain email forwarding to Gmail, Outlook, Slack, Discord, Telegram, Microsoft Teams, and HMAC-SHA256 webhooks. Free tier includes 2 custom domains, unlimited aliases, 1,000 forwarded emails/month, and a 2-way masked reply proxy.",
+      "desc_zh": "自定义域名邮箱转发至 Gmail、Outlook、Slack、Discord、Telegram、Microsoft Teams 和 HMAC-SHA256 webhooks。免费层级包含 2 个自定义域名、无限别名、每月 1,000 封转发邮件以及双向遮罩回复代理。",
+      "status": "active",
+      "first_seen": "2026-12-16",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "2ecd1b546a48",
@@ -10933,6 +10985,19 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "ac3423289b3d",
+      "kind": "entry",
+      "name": "VerificarEmails",
+      "url": "https://www.verificaremails.com/en/",
+      "category": "email",
+      "parent": null,
+      "desc_en": "Email verification service, you can validate each email address by form, on bulk by using forms, API or MCP in your AI service. Free without register.",
+      "desc_zh": "邮箱验证服务，你可以通过表单、批量使用表单、API 或在 AI 服务中使用 MCP 来验证每个邮箱地址。免费无需注册。",
+      "status": "active",
+      "first_seen": "2026-12-16",
+      "updated_at": "2026-12-16"
+    },
+    {
       "id": "efdfcf034aa4",
       "kind": "entry",
       "name": "verimail.io",
@@ -11817,6 +11882,19 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "497187135500",
+      "kind": "entry",
+      "name": "Claix",
+      "url": "https://www.claix.dev/",
+      "category": "generative-ai",
+      "parent": null,
+      "desc_en": "SQL firewall and scoped database access layer for AI agents over MCP and REST, supporting PostgreSQL, MySQL, MariaDB, SQL Server, and SQLite. Enforce multi-tenant row-scoped reads (Retrieve) and rule-based write checks and approvals (Guards). Free plan includes 50 retrieve calls/month, 1.000 guard checks/month, 1 database connection, and 1 workspace, no credit card required. [#opensource](https://github.com/claix-dev/claix-core)",
+      "desc_zh": "用于 MCP 和 REST 上 AI 代理的 SQL 防火墙和作用域数据库访问层，支持 PostgreSQL、MySQL、MariaDB、SQL Server 和 SQLite。强制执行多租户行级读取（Retrieve）和基于规则的写入检查与审批（Guards）。免费计划包含每月 50 次 Retrieve 调用、每月 1.000 次 Guard 检查、1 个数据库连接和 1 个工作区，无需信用卡。[#opensource](https://github.com/claix-dev/claix-core)",
+      "status": "active",
+      "first_seen": "2026-12-16",
+      "updated_at": "2026-12-16"
+    },
+    {
       "id": "b7ddb6fe793d",
       "kind": "entry",
       "name": "Comet Opik",
@@ -12049,6 +12127,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "3a3c678e9219",
+      "kind": "entry",
+      "name": "Weflayr",
+      "url": "https://weflayr.com/",
+      "category": "generative-ai",
+      "parent": null,
+      "desc_en": "Tracks AI cost and margin per customer for LLM apps. The SDK records the calls you make to OpenAI, Anthropic, Google and other providers, and this cost observability is always free. The OpenAI-compatible gateway is also free when you use your own provider API keys.",
+      "desc_zh": "按客户追踪 LLM 应用的 AI 成本和利润率。SDK 记录您对 OpenAI、Anthropic、Google 等提供商的调用，且此成本可观测性始终免费。当您使用自己的提供商 API 密钥时，OpenAI 兼容网关也是免费的。",
+      "status": "active",
+      "first_seen": "2026-12-16",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "853e907674e8",
@@ -13063,6 +13154,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "f5b28a48e753",
+      "kind": "entry",
+      "name": "BitHut",
+      "url": "https://bithut.app",
+      "category": "web-hosting",
+      "parent": null,
+      "desc_en": "Smart hosting for sites, bots and scripts with one shared memory for the whole team. Deploy your work straight from your AI assistant over MCP or from GitHub and GitLab, and keep project memory as docs, a log of decisions and personal notes. Free plan: one static site with no time limit, a custom domain with HTTPS and CDN, no credit card.",
+      "desc_zh": "为网站、机器人和脚本提供智能托管，整个团队共享一个内存。您可以直接通过 MCP 从 AI 助手或从 GitHub 和 GitLab 部署工作，并将项目记忆保存为文档、决策日志和个人笔记。免费计划：一个无时间限制的静态网站，带有 HTTPS 和 CDN 的自定义域名，无需信用卡。",
+      "status": "active",
+      "first_seen": "2026-12-16",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "8528d8bedc93",
@@ -17992,6 +18096,19 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "be572b5efa63",
+      "kind": "entry",
+      "name": "CheckThatPhone",
+      "url": "https://checkthatphone.com",
+      "category": "international-mobile-number-verification-api-and-sdk",
+      "parent": null,
+      "desc_en": "Phone number validation and carrier lookup API for US and Canadian numbers. Free 500 API lookups/month with card on file",
+      "desc_zh": "美国和加拿大电话号码验证和运营商查询 API。免费 500 次 API 查询/月，需保存卡信息",
+      "status": "active",
+      "first_seen": "2026-12-16",
+      "updated_at": "2026-12-16"
+    },
+    {
       "id": "e24b82562cd1",
       "kind": "entry",
       "name": "numverify",
@@ -18614,6 +18731,19 @@
       "status": "active",
       "first_seen": "2026-11-03",
       "updated_at": "2026-11-03"
+    },
+    {
+      "id": "d1ce98f4f782",
+      "kind": "entry",
+      "name": "ScreenshotEngine",
+      "url": "https://www.screenshotengine.com",
+      "category": "screenshot-apis",
+      "parent": null,
+      "desc_en": "A different Screenshot API that returns image, scrolling video, PDF or auto-updating screenshots from a single GET request, with full-page captures, CSS-selector captures and ad/cookie-banner blocking. Free plan includes 50 screenshots per month at 5 requests/minute, no card required.",
+      "desc_zh": "一种不同的 Screenshot API，可通过单个 GET 请求返回图片、滚动视频、PDF 或自动更新截图，支持全页捕获、CSS 选择器捕获和广告/cookie 弹窗拦截。免费计划包含每月 50 次截图，每分钟 5 次请求，无需信用卡。",
+      "status": "active",
+      "first_seen": "2026-12-16",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "9837d2f48a39",
