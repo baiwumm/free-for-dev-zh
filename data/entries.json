@@ -1,10 +1,10 @@
 {
   "meta": {
-    "synced_at": "2026-12-16T09:31:17.904Z",
+    "synced_at": "2026-12-17T01:49:51.787Z",
     "upstream": {
       "url": "https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md",
-      "commit_sha": "01badaa2e09f0429911aeb241a9714544f5b2873",
-      "commit_date": "2026-12-16T02:22:51Z"
+      "commit_sha": "4647479d54c89eddb615bfbb56d1a82347e9fe77",
+      "commit_date": "2026-12-16T13:24:09Z"
     },
     "counts": {
       "categories": 57,
@@ -13929,11 +13929,11 @@
       "url": "https://modal.com",
       "category": "iaas",
       "parent": null,
-      "desc_en": "AI-driven IaaS with generous compute, storage; offers $30 (might be limited to $5 on certain accounts) of free monthly credits",
-      "desc_zh": "AI 驱动的 IaaS，提供充足的计算和存储资源；每月提供 $30 免费额度（某些账户可能被限制为 $5）",
+      "desc_en": "AI-driven IaaS; offers $30 of free monthly credits; first TB-month of persistent storage never costs credits",
+      "desc_zh": "AI 驱动的 IaaS；每月提供 $30 的免费额度；前 1 TB·月的持久化存储无需消耗额度。",
       "status": "active",
       "first_seen": "2026-10-15",
-      "updated_at": "2026-10-15"
+      "updated_at": "2026-12-17"
     },
     {
       "id": "5a5740b4062c",
