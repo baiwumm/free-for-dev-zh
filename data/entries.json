@@ -1,18 +1,18 @@
 {
   "meta": {
-    "synced_at": "2026-12-19T00:42:02.403Z",
+    "synced_at": "2026-12-19T23:55:40.132Z",
     "upstream": {
       "url": "https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md",
-      "commit_sha": "9d249f22122d20ab3aa3f5bb1a58eac9924c34aa",
-      "commit_date": "2026-12-18T20:02:07Z"
+      "commit_sha": "ada3da34bb1b8922e316975fe6733567a42f9e85",
+      "commit_date": "2026-12-19T17:15:36Z"
     },
     "counts": {
       "categories": 57,
-      "active": 1477,
+      "active": 1482,
       "removed": 88,
-      "entries": 1455,
+      "entries": 1460,
       "notes": 22,
-      "translated": 1471
+      "translated": 1476
     }
   },
   "categories": [
@@ -12649,6 +12649,19 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "8a8540779438",
+      "kind": "entry",
+      "name": "Railway",
+      "url": "https://railway.com/",
+      "category": "paas",
+      "parent": null,
+      "desc_en": "Deploy containers, databases, sandboxes, etc. Free plan includes $5 in monthly credits, 3 services (1 vCPU, 0.5GB RAM each), 0.5GB volume storage & 10GB bucket storage (higher resources limits during 1st month)",
+      "desc_zh": "部署容器、数据库、沙箱等。免费套餐包含每月 5 美元的积分、3 个服务（每个 1 vCPU、0.5GB 内存）、0.5GB 卷存储和 10GB 存储桶存储（第 1 个月期间资源限制更高）",
+      "status": "active",
+      "first_seen": "2026-12-19",
+      "updated_at": "2026-12-19"
+    },
+    {
       "id": "178bf7559f8a",
       "kind": "entry",
       "name": "Ravion",
@@ -13949,17 +13962,30 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "df2603e1648c",
+      "kind": "entry",
+      "name": "Hoody",
+      "url": "https://hoody.com/",
+      "category": "iaas",
+      "parent": null,
+      "desc_en": "Cloud Linux machines for AI & dev; 3 always-on computers with 2 vCPU, 3GB RAM & 20GB disk each for free (limited stock), no card required; desktop GUI, shell, etc. included",
+      "desc_zh": "面向 AI 和开发的 Cloud Linux 机器；免费提供 3 台常驻计算机，每台 2 vCPU、3GB 内存和 20GB 磁盘（库存有限），无需信用卡；包含桌面 GUI、Shell 等",
+      "status": "active",
+      "first_seen": "2026-12-19",
+      "updated_at": "2026-12-19"
+    },
+    {
       "id": "ac3e041ef18a",
       "kind": "entry",
       "name": "InstaBox",
       "url": "https://instabox.sh/",
       "category": "iaas",
       "parent": null,
-      "desc_en": "Cloud Linux machine for AI agents and developers, running on Firecracker microVMs with Docker and common toolchains preinstalled. Free plan: one 4 vCPU / 8 GiB machine, 20 GiB disk, 5 snapshots and 100 GiB egress per month, no credit card required. Not a persistent VPS: a free machine pauses after 30 minutes idle and runs at most 8 hours per session.",
-      "desc_zh": "面向 AI 代理和开发者的 Cloud Linux 机器，运行在 Firecracker microVM 上，并预装了 Docker 和常用工具链。免费计划：一台 4 vCPU / 8 GiB 的机器，20 GiB 磁盘，每月 5 个快照和 100 GiB 出站流量，无需信用卡。非持久化 VPS：免费机器在空闲 30 分钟后会暂停，且每次会话最多运行 8 小时。",
+      "desc_en": "Cloud Linux machine for AI agents and developers, running on Firecracker microVMs with Docker and common toolchains preinstalled. Free plan: one 4 vCPU / 8 GiB machine, 20 GiB workspace disk, 16GiB root disk, 5 snapshots and 100 GiB egress per month, no credit card required. Not a persistent VPS: a free machine pauses after 30 minutes idle and runs at most 8 hours per session.",
+      "desc_zh": "面向 AI 代理和开发者的 Cloud Linux 机器，运行在 Firecracker microVMs 上，并预装 Docker 和常用工具链。免费套餐：一台 4 vCPU / 8 GiB 机器、20 GiB 工作区磁盘、16GiB 根磁盘、每月 5 个快照和 100 GiB 出站流量，无需信用卡。非持久化 VPS：免费机器在 30 分钟空闲后会暂停，每次会话最多运行 8 小时",
       "status": "active",
       "first_seen": "2026-11-09",
-      "updated_at": "2026-11-09"
+      "updated_at": "2026-12-19"
     },
     {
       "id": "87a31874cce0",
@@ -13968,11 +13994,11 @@
       "url": "https://modal.com",
       "category": "iaas",
       "parent": null,
-      "desc_en": "AI-driven IaaS; offers $30 of free monthly credits; first TB-month of persistent storage never costs credits",
-      "desc_zh": "AI 驱动的 IaaS；每月提供 $30 的免费额度；前 1 TB·月的持久化存储无需消耗额度。",
+      "desc_en": "AI-driven IaaS; offers $30 of free monthly credits; first TB-month of persistent storage never costs credits; GPU access needs a credit card",
+      "desc_zh": "AI 驱动的 IaaS；提供每月 30 美元的免费积分；第一个 TB-月的持久化存储从不消耗积分；GPU 访问需要信用卡",
       "status": "active",
       "first_seen": "2026-10-15",
-      "updated_at": "2026-12-17"
+      "updated_at": "2026-12-19"
     },
     {
       "id": "5a5740b4062c",
@@ -13981,11 +14007,24 @@
       "url": "https://outplane.com",
       "category": "iaas",
       "parent": null,
-      "desc_en": "Cloud sandboxes for coding agents (Hangars) plus app hosting in Germany. Free: Hangars, cloud machines where agents like Claude Code, Codex and Cursor run, with no credit card required; the agent uses your own plan or API key. App hosting is paid, from $9/month with a 14-day free trial.",
-      "desc_zh": "用于编码代理（Hangars）的云沙箱以及德国的应用托管。免费：Hangars，即 Claude Code、Codex 和 Cursor 等代理运行的云机器，无需信用卡；代理使用您自己的套餐或 API 密钥。应用托管为付费，每月 9 美元起，提供 14 天免费试用。",
+      "desc_en": "Cloud sandboxes for coding agents (Hangars) plus app hosting in Germany. Free: Hangars, cloud machines where agents like Claude Code, Codex and Cursor run; the agent uses your own plan or API key. App hosting is paid, from $9/month with a 14-day free trial. (Card may be required.)",
+      "desc_zh": "面向编码代理的 Cloud sandboxes (Hangars) 以及德国的应用托管。免费：Hangars、代理（如 Claude Code、Codex 和 Cursor）运行的云机器；代理使用你自己的套餐或 API 密钥。应用托管为付费，从 9 美元/月起，提供 14 天免费试用。（可能需要信用卡。）",
       "status": "active",
       "first_seen": "2026-11-15",
-      "updated_at": "2026-11-15"
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "07688c679928",
+      "kind": "entry",
+      "name": "Upstash Box",
+      "url": "https://upstash.com/box",
+      "category": "iaas",
+      "parent": null,
+      "desc_en": "Cloud microVMs for agents; 5 CPU-hrs per month & 10 concurrent boxes, each with 2 vCPU, 4GB RAM, 10GB disk & 1h idle sleep",
+      "desc_zh": "面向代理的 Cloud microVMs；每月 5 CPU-小时和 10 个并发盒子，每个盒子拥有 2 vCPU、4GB 内存、10GB 磁盘和 1h 空闲睡眠",
+      "status": "active",
+      "first_seen": "2026-12-19",
+      "updated_at": "2026-12-19"
     },
     {
       "id": "8a6fd549de29",
@@ -14176,11 +14215,11 @@
       "url": "https://neon.com",
       "category": "managed-data-services",
       "parent": null,
-      "desc_en": "Managed Postgres, 0.5 GB of storage per project, 100 projects, 10 branches per project, 100 CU-hours of compute per project per month, autoscaling up to 2 CU, scales to zero after 5 minutes. Includes S3-compatible Object Storage with 5 GB per project that branches with the database. 5 GB of network transfer per project, shared across all products.",
-      "desc_zh": "托管 Postgres，每个项目 0.5 GB 存储，100 个项目，每个项目 10 个分支，每个项目每月 100 CU-hours 计算量，自动扩展至最高 2 CU，5 分钟后缩容至零。包含 S3 兼容对象存储，每个项目 5 GB，随数据库一起分支。每个项目 5 GB 网络传输，在所有产品间共享。",
+      "desc_en": "Managed Postgres, 1 GB of storage per project, 100 projects, 10 branches per project, 100 CU-hours of compute per project per month, autoscaling up to 2 CU, scales to zero after 5 minutes. Includes S3-compatible Object Storage with 5 GB per project that branches with the database. 5 GB of network transfer per project, shared across all products.",
+      "desc_zh": "托管 Postgres，每个项目 1 GB 存储，100 个项目，每个项目 10 个分支，每个项目每月 100 CU-小时的计算，自动扩展至 2 CU，5 分钟后归零。包含与数据库分支的 S3 兼容对象存储，每个项目 5 GB 网络流量，在所有产品之间共享。",
       "status": "active",
       "first_seen": "2026-10-15",
-      "updated_at": "2026-10-15"
+      "updated_at": "2026-12-19"
     },
     {
       "id": "587fcc58a84c",
@@ -14202,11 +14241,11 @@
       "url": "https://prisma.io/postgres",
       "category": "managed-data-services",
       "parent": null,
-      "desc_en": "Super fast hosted Postgres (PostgreSQL 17) built on unikernels and running on bare metal, with zero cold starts. Free plan includes 1.01 GB storage, 200k operations per month and 50 databases, no credit card required. Works with any Postgres client or ORM.",
-      "desc_zh": "构建于 unikernel 之上、运行在裸金属上的超快托管 Postgres（PostgreSQL 17），零冷启动。免费套餐包含 1.01 GB 存储、每月 20 万次操作和 50 个数据库，无需信用卡。可与任何 Postgres 客户端或 ORM 配合使用。",
+      "desc_en": "Super fast hosted Postgres (PostgreSQL 17) built on unikernels and running on bare metal, with zero cold starts. Free plan includes 2 GB storage, 200k operations per month and 50 databases, no credit card required. Works with any Postgres client or ORM.",
+      "desc_zh": "基于 unikernels 并运行在裸金属上的超快托管 Postgres (PostgreSQL 17)，零冷启动。免费套餐包含 2 GB 存储、每月 200k 次操作和 50 个数据库，无需信用卡。适用于任何 Postgres 客户端或 ORM。",
       "status": "active",
       "first_seen": "2026-10-15",
-      "updated_at": "2026-10-15"
+      "updated_at": "2026-12-19"
     },
     {
       "id": "87b5f8caa1bd",
@@ -14319,11 +14358,11 @@
       "url": "https://turso.tech/",
       "category": "managed-data-services",
       "parent": null,
-      "desc_en": "Turso is SQLite Developer Experience in an Edge Database. Turso provides a Free Forever starter plan, 9 GB of total storage, Up to 500 databases, Up to 3 locations, 1 billion row reads per month, and Local development support with SQLite.",
-      "desc_zh": "Turso 是边缘数据库中的 SQLite 开发者体验。Turso 提供 Free Forever 入门计划：总存储 9 GB、最多 500 个数据库、最多 3 个位置、每月 10 亿次行读取，并支持使用 SQLite 进行本地开发。",
+      "desc_en": "Turso is SQLite Developer Experience in an Edge Database. Turso provides a Free Forever starter plan, 5 GB of total storage, Up to 100 databases, Up to 3 locations, 500M row reads per month, and Local development support with SQLite.",
+      "desc_zh": "Turso 是 Edge Database 中的 SQLite 开发者体验。Turso 提供 Free Forever starter 套餐，总共 5 GB 存储，最多 100 个数据库，最多 3 个位置，每月 500M 行读取，以及带有 SQLite 的本地开发支持。",
       "status": "active",
       "first_seen": "2026-10-15",
-      "updated_at": "2026-10-15"
+      "updated_at": "2026-12-19"
     },
     {
       "id": "e5e6674c1c01",
@@ -14337,6 +14376,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "66ae75c313af",
+      "kind": "entry",
+      "name": "YugabyteDB AMP (aka Aeon)",
+      "url": "[http://cloud.yugabyte.com/](https://docs.yugabyte.com/stable/yugabyte-cloud/serverless/",
+      "category": "managed-data-services",
+      "parent": null,
+      "desc_en": ") - Serverless Postgres, offering 1 cluster (currently always-on) with 2 vCPU, 16GB RAM & 100GB disk",
+      "desc_zh": ") - Serverless Postgres，提供 1 个集群（目前始终在线），拥有 2 vCPU、16GB 内存和 100GB 磁盘",
+      "status": "active",
+      "first_seen": "2026-12-19",
+      "updated_at": "2026-12-19"
     },
     {
       "id": "bfbedc1cf392",
@@ -19095,6 +19147,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "43c4ca455de0",
+      "kind": "entry",
+      "name": "SiteDetour",
+      "url": "https://www.sitedetour.com/",
+      "category": "miscellaneous",
+      "parent": null,
+      "desc_en": "URL redirect service with automatic SSL certificates, dynamic redirection and a full REST API. Free plan includes one domain with HTTPS.",
+      "desc_zh": "URL 重定向服务，提供自动 SSL 证书、动态重定向和完整的 REST API。免费套餐包含一个带有 HTTPS 的域名",
+      "status": "active",
+      "first_seen": "2026-12-19",
+      "updated_at": "2026-12-19"
     },
     {
       "id": "d72ec13567e1",
