@@ -1,18 +1,18 @@
 {
   "meta": {
-    "synced_at": "2026-12-17T01:49:51.787Z",
+    "synced_at": "2026-12-19T00:42:02.403Z",
     "upstream": {
       "url": "https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md",
-      "commit_sha": "4647479d54c89eddb615bfbb56d1a82347e9fe77",
-      "commit_date": "2026-12-16T13:24:09Z"
+      "commit_sha": "9d249f22122d20ab3aa3f5bb1a58eac9924c34aa",
+      "commit_date": "2026-12-18T20:02:07Z"
     },
     "counts": {
       "categories": 57,
-      "active": 1473,
+      "active": 1477,
       "removed": 88,
-      "entries": 1451,
+      "entries": 1455,
       "notes": 22,
-      "translated": 1467
+      "translated": 1471
     }
   },
   "categories": [
@@ -2078,6 +2078,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "dc84c5edc358",
+      "kind": "entry",
+      "name": "Carimagery",
+      "url": "https://carimageryapi.com",
+      "category": "apis-data-and-ml",
+      "parent": null,
+      "desc_en": "Car, van, truck and motorcycle images on a transparent background by make, model, year and color, as WebP or PNG. The free tier includes 100 images per month, no credit card required.",
+      "desc_zh": "按品牌、型号、年份和颜色分类的透明背景汽车、货车、卡车和摩托车图片，支持 WebP 或 PNG 格式。免费套餐每月包含 100 张图片，无需信用卡。",
+      "status": "active",
+      "first_seen": "2026-12-19",
+      "updated_at": "2026-12-19"
     },
     {
       "id": "1f5df1dcb1da",
@@ -6721,6 +6734,19 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "782d236b051f",
+      "kind": "entry",
+      "name": "Guardfos WordPress Scanner",
+      "url": "https://guardfos.com/wordpress-scanner/",
+      "category": "security-and-pki",
+      "parent": null,
+      "desc_en": "Free online website security scanner for WordPress and WooCommerce sites. Runs 30+ passive checks (SSL/HSTS, security headers, outdated WordPress core and plugins, exposed sensitive files, user enumeration, XML-RPC, WAF, SPF/DMARC, suspicious third-party scripts and more), no signup required.",
+      "desc_zh": "免费在线网站安全扫描器，适用于 WordPress 和 WooCommerce 网站。执行 30 多项被动检查（SSL/HSTS、安全头、过时的 WordPress 核心和插件、暴露的敏感文件、用户枚举、XML-RPC、WAF、SPF/DMARC、可疑的第三方脚本等），无需注册。",
+      "status": "active",
+      "first_seen": "2026-12-19",
+      "updated_at": "2026-12-19"
+    },
+    {
       "id": "60f3ce3ea411",
       "kind": "entry",
       "name": "HasMySecretLeaked",
@@ -8617,6 +8643,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "d49eb1ad6cf1",
+      "kind": "entry",
+      "name": "Hollowbeat",
+      "url": "https://hollowbeat.com",
+      "category": "monitoring",
+      "parent": null,
+      "desc_en": "Monitor cron jobs, automations, and scheduled tasks for missed, late, and failed runs. Free tier: 3 watches and email alerts, no credit card required.",
+      "desc_zh": "监控 cron 任务、自动化和计划任务，检测遗漏、延迟和失败的运行。免费套餐：3 个监控项和邮件提醒，无需信用卡。",
+      "status": "active",
+      "first_seen": "2026-12-19",
+      "updated_at": "2026-12-19"
     },
     {
       "id": "44b3ff522068",
@@ -14506,6 +14545,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "3e58bd79287e",
+      "kind": "entry",
+      "name": "Underpass",
+      "url": "https://getunderpass.com/",
+      "category": "tunneling-webrtc-web-socket-servers-and-other-routers",
+      "parent": null,
+      "desc_en": "Mesh VPN that connects all your computers and servers in one private network, with direct encrypted connections, remote control and AI agents that fix machines after you approve. Free plan for up to 6 users and 100 devices, with every feature included and commercial use allowed.",
+      "desc_zh": "Mesh VPN，将您所有计算机和服务器连接到一个私有网络中，提供直接加密连接、远程控制和 AI 代理（经您批准后自动修复机器）。免费计划支持最多 6 个用户和 100 台设备，包含所有功能并允许商业使用。",
+      "status": "active",
+      "first_seen": "2026-12-19",
+      "updated_at": "2026-12-19"
     },
     {
       "id": "3fe232d950a1",
