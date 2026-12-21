@@ -1,18 +1,18 @@
 {
   "meta": {
-    "synced_at": "2026-12-19T23:55:40.132Z",
+    "synced_at": "2026-12-21T00:30:40.445Z",
     "upstream": {
       "url": "https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md",
-      "commit_sha": "ada3da34bb1b8922e316975fe6733567a42f9e85",
-      "commit_date": "2026-12-19T17:15:36Z"
+      "commit_sha": "0392f4ff7ca5f38cfdf9c3cfb73e536078658c0d",
+      "commit_date": "2026-12-20T20:09:13Z"
     },
     "counts": {
       "categories": 57,
-      "active": 1482,
-      "removed": 88,
-      "entries": 1460,
+      "active": 1484,
+      "removed": 89,
+      "entries": 1462,
       "notes": 22,
-      "translated": 1476
+      "translated": 1478
     }
   },
   "categories": [
@@ -12655,11 +12655,11 @@
       "url": "https://railway.com/",
       "category": "paas",
       "parent": null,
-      "desc_en": "Deploy containers, databases, sandboxes, etc. Free plan includes $5 in monthly credits, 3 services (1 vCPU, 0.5GB RAM each), 0.5GB volume storage & 10GB bucket storage (higher resources limits during 1st month)",
-      "desc_zh": "部署容器、数据库、沙箱等。免费套餐包含每月 5 美元的积分、3 个服务（每个 1 vCPU、0.5GB 内存）、0.5GB 卷存储和 10GB 存储桶存储（第 1 个月期间资源限制更高）",
+      "desc_en": "Deploy containers, databases, sandboxes, etc. Free plan includes $5 in monthly credits, 3 web services (1 vCPU, 0.5GB RAM each), 0.5GB volume storage & 10GB bucket storage (higher resources limits during 1st month)",
+      "desc_zh": "部署容器、数据库、沙箱等。免费计划包含每月 5 美元的额度、3 个 Web 服务（每个 1 vCPU、0.5GB 内存）、0.5GB 卷存储和 10GB 存储桶存储（第 1 个月资源限制更高）",
       "status": "active",
       "first_seen": "2026-12-19",
-      "updated_at": "2026-12-19"
+      "updated_at": "2026-12-21"
     },
     {
       "id": "178bf7559f8a",
@@ -12673,6 +12673,19 @@
       "status": "active",
       "first_seen": "2026-11-19",
       "updated_at": "2026-11-19"
+    },
+    {
+      "id": "7c1f8bd9c39b",
+      "kind": "entry",
+      "name": "Reverhost",
+      "url": "https://reverhost.com/",
+      "category": "paas",
+      "parent": null,
+      "desc_en": "Host Docker apps, Postgres databases and S3 storage. Free plan includes 5 apps (0.5 vCPU, 256MB RAM each), 5 databases (128MB each), 5 buckets (256MB each) and 150 build minutes/month. Apps sleep after 60 minutes idle.",
+      "desc_zh": "托管 Docker 应用、Postgres 数据库和 S3 存储。免费计划包含 5 个应用（每个 0.5 vCPU、256MB 内存）、5 个数据库（每个 128MB）、5 个存储桶（每个 256MB）以及每月 150 分钟构建时间。应用在空闲 60 分钟后进入休眠。",
+      "status": "active",
+      "first_seen": "2026-12-21",
+      "updated_at": "2026-12-21"
     },
     {
       "id": "507d926e54a1",
@@ -13832,6 +13845,19 @@
       "updated_at": "2026-11-15"
     },
     {
+      "id": "c2d8c7b6f2af",
+      "kind": "entry",
+      "name": "xip.nz",
+      "url": "https://xip.nz/",
+      "category": "dns",
+      "parent": null,
+      "desc_en": "Free public wildcard DNS for local development and testing provided by [BTIT](https://btit.nz) and hosted in Wellington, New Zealand. A hostname such as `app.192-168-1-42.xip.nz` resolves to `192.168.1.42`. No account or API key required.",
+      "desc_zh": "由 [BTIT](https://btit.nz) 提供的免费公共通配符 DNS，用于本地开发和测试，托管于新西兰惠灵顿。主机名如 `app.192-168-1-42.xip.nz` 解析至 `192.168.1.42`。无需账户或 API 密钥。",
+      "status": "active",
+      "first_seen": "2026-12-21",
+      "updated_at": "2026-12-21"
+    },
+    {
       "id": "fae652760f20",
       "kind": "entry",
       "name": "zilore.com",
@@ -14378,17 +14404,17 @@
       "updated_at": "2026-10-15"
     },
     {
-      "id": "66ae75c313af",
+      "id": "13fe7e9d19b4",
       "kind": "entry",
       "name": "YugabyteDB AMP (aka Aeon)",
-      "url": "[http://cloud.yugabyte.com/](https://docs.yugabyte.com/stable/yugabyte-cloud/serverless/",
+      "url": "https://docs.yugabyte.com/stable/yugabyte-cloud/serverless/",
       "category": "managed-data-services",
       "parent": null,
-      "desc_en": ") - Serverless Postgres, offering 1 cluster (currently always-on) with 2 vCPU, 16GB RAM & 100GB disk",
-      "desc_zh": ") - Serverless Postgres，提供 1 个集群（目前始终在线），拥有 2 vCPU、16GB 内存和 100GB 磁盘",
+      "desc_en": "Serverless Postgres, offering 1 cluster (currently always-on) with 2 vCPU, 16GB RAM & 100GB disk",
+      "desc_zh": "Serverless Postgres，提供 1 个集群（目前始终在线），配备 2 vCPU、16GB 内存和 100GB 磁盘",
       "status": "active",
-      "first_seen": "2026-12-19",
-      "updated_at": "2026-12-19"
+      "first_seen": "2026-12-21",
+      "updated_at": "2026-12-21"
     },
     {
       "id": "bfbedc1cf392",
@@ -19511,6 +19537,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "66ae75c313af",
+      "kind": "entry",
+      "name": "YugabyteDB AMP (aka Aeon)",
+      "url": "[http://cloud.yugabyte.com/](https://docs.yugabyte.com/stable/yugabyte-cloud/serverless/",
+      "category": "managed-data-services",
+      "parent": null,
+      "desc_en": ") - Serverless Postgres, offering 1 cluster (currently always-on) with 2 vCPU, 16GB RAM & 100GB disk",
+      "desc_zh": ") - Serverless Postgres，提供 1 个集群（目前始终在线），拥有 2 vCPU、16GB 内存和 100GB 磁盘",
+      "status": "removed",
+      "first_seen": "2026-12-19",
+      "updated_at": "2026-12-21"
     },
     {
       "id": "191969f16037",
