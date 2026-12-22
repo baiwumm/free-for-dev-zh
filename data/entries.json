@@ -1,18 +1,18 @@
 {
   "meta": {
-    "synced_at": "2026-12-21T00:30:40.445Z",
+    "synced_at": "2026-12-22T02:44:47.616Z",
     "upstream": {
       "url": "https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md",
-      "commit_sha": "0392f4ff7ca5f38cfdf9c3cfb73e536078658c0d",
-      "commit_date": "2026-12-20T20:09:13Z"
+      "commit_sha": "ed92e61c895c7eb2cfd199c22829440f83aa4e04",
+      "commit_date": "2026-12-21T20:07:27Z"
     },
     "counts": {
       "categories": 57,
-      "active": 1484,
+      "active": 1487,
       "removed": 89,
-      "entries": 1462,
+      "entries": 1465,
       "notes": 22,
-      "translated": 1478
+      "translated": 1481
     }
   },
   "categories": [
@@ -448,11 +448,11 @@
       "url": "https://aistudio.google.com/",
       "category": "major-cloud-providers",
       "parent": "cb4615dc86c9",
-      "desc_en": "Get free access to Gemini 3.5 Flash, Gemini 3 Flash and Gemma 4 models. The free tier for Flash offers 5 requests per minute, 20 requests per day, and 250k input tokens per minute. Meanwhile the free tier for Gemma 4 offers 30 requests per minute, 14.4k requests per day, but (only) 16k input tokens per minute.",
-      "desc_zh": "免费访问 Gemini 3.5 Flash、Gemini 3 Flash 和 Gemma 4 模型。Flash 免费层提供每分钟 5 次请求，每天 20 次请求，以及每分钟 250k 输入 token。同时，Gemma 4 免费层提供每分钟 30 次请求，每天 14.4k 次请求，但（仅）每分钟 16k 输入 token。",
+      "desc_en": "Free access to a selection of Gemini and Gemma models, subject to daily and per-minute rate limits.",
+      "desc_zh": "免费访问精选的 Gemini 和 Gemma 模型，受每日和每分钟速率限制。",
       "status": "active",
       "first_seen": "2026-10-15",
-      "updated_at": "2026-10-15"
+      "updated_at": "2026-12-22"
     },
     {
       "id": "36623dbf64e7",
@@ -3196,6 +3196,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "3a020f973e6a",
+      "kind": "entry",
+      "name": "NetAPI",
+      "url": "https://netapi.com/help/api/",
+      "category": "apis-data-and-ml",
+      "parent": null,
+      "desc_en": "Domain list data API. Without a key: 1,000 requests/day to the free JSON methods (rank in its Top 1M, checks against its compromised-domain, compromised-IP and adult-site lists, zone figures) and a search of newly registered domains. A free account adds domain and reverse IP lookups (50/day). The Top 1M and the threat lists are free daily downloads under CC BY 4.0.",
+      "desc_zh": "域名列表数据 API。无需密钥：免费 JSON 方法（排名在其 Top 1M，检查其受损域名、受损 IP 和成人网站列表，区域数据）每日 1,000 次请求，以及新注册域名搜索。免费账户增加域名和反向 IP 查询（50/天）。Top 1M 和威胁列表可在 CC BY 4.0 下免费每日下载。",
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "updated_at": "2026-12-22"
     },
     {
       "id": "e616d46e538c",
@@ -7993,6 +8006,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "611848be8230",
+      "kind": "entry",
+      "name": "WolfSMS",
+      "url": "https://usewolfsms.com",
+      "category": "messaging-and-streaming",
+      "parent": null,
+      "desc_en": "Let AI agents like Claude and ChatGPT read and send SMS from your own Android phone or iPhone. Free to use with 1 phone and unlimited agents.",
+      "desc_zh": "让 Claude 和 ChatGPT 等 AI 代理读取和发送来自您自己的 Android 手机或 iPhone 的短信。1 部手机免费使用，无限代理。",
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "updated_at": "2026-12-22"
     },
     {
       "id": "9d190b639299",
@@ -16170,6 +16196,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "eadc45292ddc",
+      "kind": "entry",
+      "name": "UrlChart",
+      "url": "https://urlchart.com",
+      "category": "storage-and-media-processing",
+      "parent": null,
+      "desc_en": "Legacy Google Image Charts compatible PNG rendering API (including QR codes). Free tier includes 1,000 unique renders/month per IP (edge cache hits uncounted), no signup, API key, or watermark, up to 1000 px / 1 MP.",
+      "desc_zh": "兼容旧版 Google Image Charts 的 PNG 渲染 API（包括二维码）。免费层级包括每个 IP 每月 1,000 次唯一渲染（边缘缓存命中不计入），无需注册、API 密钥或水印，最高 1000 px / 1 MP。",
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "updated_at": "2026-12-22"
     },
     {
       "id": "0d20b8cb6af0",
