@@ -1,18 +1,18 @@
 {
   "meta": {
-    "synced_at": "2026-12-22T02:44:47.616Z",
+    "synced_at": "2026-12-25T01:27:58.089Z",
     "upstream": {
       "url": "https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md",
-      "commit_sha": "ed92e61c895c7eb2cfd199c22829440f83aa4e04",
-      "commit_date": "2026-12-21T20:07:27Z"
+      "commit_sha": "7df304ca154736d5f31e81adb7b193c7404c298f",
+      "commit_date": "2026-12-24T15:31:21Z"
     },
     "counts": {
       "categories": 57,
-      "active": 1487,
+      "active": 1491,
       "removed": 89,
-      "entries": 1465,
+      "entries": 1469,
       "notes": 22,
-      "translated": 1481
+      "translated": 1485
     }
   },
   "categories": [
@@ -2691,6 +2691,19 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "ebf74c9dc3e4",
+      "kind": "entry",
+      "name": "HyJobs",
+      "url": "https://hyjobs.io",
+      "category": "apis-data-and-ml",
+      "parent": null,
+      "desc_en": "European job postings API from 11 countries. Free plan 500 postings per month.",
+      "desc_zh": "来自 11 个国家的欧洲职位发布 API。免费计划每月 500 条职位发布。",
+      "status": "active",
+      "first_seen": "2026-12-25",
+      "updated_at": "2026-12-25"
+    },
+    {
       "id": "515be44b7409",
       "kind": "entry",
       "name": "Insomnia",
@@ -2736,11 +2749,11 @@
       "url": "https://ipwho.org/",
       "category": "apis-data-and-ml",
       "parent": null,
-      "desc_en": "2,000 free requests per day. Fast, enterprise grade API at non-enterprise prices. Trusted by developers, corporate, government and education clients. Servers in 12+ regions.",
-      "desc_zh": "每天 2,000 次免费请求。以非企业级价格提供快速的企业级 API。深受开发者、企业、政府和教育客户信赖。服务器遍布 12+ 个地区。",
+      "desc_en": "2,000 free requests per day, with every data field and no credit card. $10 a month (billed yearly) buys 250,000 requests per day. Fast, enterprise grade API at non-enterprise prices. Trusted by developers, startups, enterprises, agencies and public-sector teams in 100+ countries. Runs from 16 cities on 6 continents.",
+      "desc_zh": "每天 2,000 次免费请求，包含所有数据字段且无需信用卡。每月 10 美元（按年计费）可购买每天 250,000 次请求。非企业级价格提供快速、企业级 API。被 100 多个国家的开发者、初创企业、企业、代理机构和公共部门团队信赖。在 6 大洲的 16 个城市运行。",
       "status": "active",
       "first_seen": "2026-10-15",
-      "updated_at": "2026-10-15"
+      "updated_at": "2026-12-25"
     },
     {
       "id": "4f75593ee35e",
@@ -3066,6 +3079,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "6730a42d1dec",
+      "kind": "entry",
+      "name": "MailPeel",
+      "url": "https://mailpeel.com",
+      "category": "apis-data-and-ml",
+      "parent": null,
+      "desc_en": "AI email parser that turns forwarded emails into structured JSON for webhooks, Google Sheets, CSV, REST API, and MCP. Free tier includes 50 emails/month, 2 parsers, 1 Google Sheet, and 2 read-only API keys, no credit card required.",
+      "desc_zh": "AI 邮件解析器，将转发的邮件转换为结构化 JSON，用于 webhooks、Google Sheets、CSV、REST API 和 MCP。免费层级包含每月 50 封邮件、2 个解析器、1 个 Google Sheet 和 2 个只读 API 密钥，无需信用卡。",
+      "status": "active",
+      "first_seen": "2026-12-25",
+      "updated_at": "2026-12-25"
     },
     {
       "id": "e0f428c06005",
@@ -3768,6 +3794,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "95801b151fcc",
+      "kind": "entry",
+      "name": "Valinvo",
+      "url": "https://valinvo.bmk-hub.com",
+      "category": "apis-data-and-ml",
+      "parent": null,
+      "desc_en": "API that creates and validates XRechnung, ZUGFeRD / Factur-X and Peppol BIS invoices. Free for 100 documents a month with a free key, or 2 invoices a day without a key.",
+      "desc_zh": "创建和验证 XRechnung、ZUGFeRD / Factur-X 和 Peppol BIS 发票的 API。每月 100 份文档免费（需密钥），或每天 2 份发票免费（无需密钥）。",
+      "status": "active",
+      "first_seen": "2026-12-25",
+      "updated_at": "2026-12-25"
     },
     {
       "id": "0378938f2041",
@@ -12816,6 +12855,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "5b8b057a1dca",
+      "kind": "entry",
+      "name": "ZexaHosting",
+      "url": "https://zexahost.org",
+      "category": "paas",
+      "parent": null,
+      "desc_en": "Deploy Python or Node.js applications on a Swiss infrastructure for absolutely free, no credit card needed. The free tier gives you 0.25vCPU 256MiB RAM and 2GiB Storage, perfect for a simple bot. If we see interest, we will release paid plans as well. One app per user, suspended after 7 days turned off.",
+      "desc_zh": "在瑞士基础设施上免费部署 Python 或 Node.js 应用程序，无需信用卡。免费层级提供 0.25vCPU、256MiB 内存和 2GiB 存储，非常适合简单的机器人。如果我们看到兴趣，也会推出付费计划。每个用户一个应用，关闭 7 天后暂停。",
+      "status": "active",
+      "first_seen": "2026-12-25",
+      "updated_at": "2026-12-25"
     },
     {
       "id": "b7278ee260bb",
