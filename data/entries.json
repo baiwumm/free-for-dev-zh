@@ -1,18 +1,18 @@
 {
   "meta": {
-    "synced_at": "2026-12-25T01:27:58.089Z",
+    "synced_at": "2026-12-28T01:21:54.703Z",
     "upstream": {
       "url": "https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md",
-      "commit_sha": "7df304ca154736d5f31e81adb7b193c7404c298f",
-      "commit_date": "2026-12-24T15:31:21Z"
+      "commit_sha": "c50be883e3841de4aced1e6a39bb82a25cfc7861",
+      "commit_date": "2026-12-27T19:31:28Z"
     },
     "counts": {
       "categories": 57,
-      "active": 1491,
+      "active": 1500,
       "removed": 89,
-      "entries": 1469,
+      "entries": 1478,
       "notes": 22,
-      "translated": 1485
+      "translated": 1494
     }
   },
   "categories": [
@@ -1885,6 +1885,19 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "97508617a468",
+      "kind": "entry",
+      "name": "Aceituno",
+      "url": "https://aceituno.io",
+      "category": "apis-data-and-ml",
+      "parent": null,
+      "desc_en": "European webhook gateway: avoid losing your webhooks. It has a dashboard with all your events, retries, replay, filters and rate limits. Comes with its own API and Terraform provider. The free account includes up to 10,000 events a month and 7 days of retention, no credit card needed.",
+      "desc_zh": "欧洲 webhook 网关：避免丢失你的 webhooks。它拥有包含所有事件、重试、重放、过滤和速率限制的仪表板。自带 API 和 Terraform provider。免费账户每月包含最多 10,000 个事件和 7 天的保留期，无需信用卡。",
+      "status": "active",
+      "first_seen": "2026-12-28",
+      "updated_at": "2026-12-28"
+    },
+    {
       "id": "12563209e524",
       "kind": "entry",
       "name": "AlphaAI",
@@ -3196,6 +3209,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "fb2a63304741",
+      "kind": "entry",
+      "name": "MockAPI.com",
+      "url": "https://mockapi.com/",
+      "category": "apis-data-and-ml",
+      "parent": null,
+      "desc_en": "Create and host mock REST and GraphQL APIs with realistic data, stateful CRUD, simulated latency, rate limits, and error scenarios. Supports OpenAPI and Postman imports, and MCP integration for AI agents. Free forever with 3 projects, 25 endpoints per project, and 2,000 requests per month per project.",
+      "desc_zh": "使用逼真的数据、有状态 CRUD、模拟延迟、速率限制和错误场景创建并托管模拟 REST 和 GraphQL API。支持 OpenAPI 和 Postman 导入，以及用于 AI 代理的 MCP 集成。永久免费，包含 3 个项目，每个项目 25 个端点，以及每个项目每月 2,000 个请求。",
+      "status": "active",
+      "first_seen": "2026-12-28",
+      "updated_at": "2026-12-28"
     },
     {
       "id": "2250006edaa4",
@@ -6071,6 +6097,19 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "9deb0be6885c",
+      "kind": "entry",
+      "name": "Zipline CI/CD",
+      "url": "https://zipline.fast",
+      "category": "ci-and-cd",
+      "parent": null,
+      "desc_en": "Ultra cheap ci runners, 5x cheaper then github with great performance. Free plan includes up to 12,000 vCPU-minutes every month (6,000 minutes on a 2 vCPU machine), no card needed.",
+      "desc_zh": "超便宜的 CI runners，比 GitHub 便宜 5 倍，性能出色。免费计划每月包含最多 12,000 vCPU 分钟（在 2 vCPU 机器上为 6,000 分钟），无需信用卡。",
+      "status": "active",
+      "first_seen": "2026-12-28",
+      "updated_at": "2026-12-28"
+    },
+    {
       "id": "bd25dcef7318",
       "kind": "entry",
       "name": "Appetize",
@@ -6316,6 +6355,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "da07dc4e88d3",
+      "kind": "entry",
+      "name": "Peekgate",
+      "url": "https://peekgate.com/",
+      "category": "testing",
+      "parent": null,
+      "desc_en": "Test websites in live, cloud-hosted Chromium and Firefox browsers. Free 5-minute sessions, up to 5 sessions per day per IP. No signup required.",
+      "desc_zh": "在实时、云托管的 Chromium 和 Firefox 浏览器中测试网站。免费 5 分钟会话，每个 IP 每天最多 5 个会话。无需注册。",
+      "status": "active",
+      "first_seen": "2026-12-28",
+      "updated_at": "2026-12-28"
     },
     {
       "id": "14aeab457a37",
@@ -6994,6 +7046,19 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "2eea0a6e2fac",
+      "kind": "entry",
+      "name": "RedBit SSL",
+      "url": "https://ssl.redbit.net/",
+      "category": "security-and-pki",
+      "parent": null,
+      "desc_en": "SSL certificate issuance, management, and automation with guides for common services.  One domain certificate and its \"www\" subdomain are free for as long as you use the service.",
+      "desc_zh": "SSL 证书的签发、管理和自动化，附带常见服务的指南。只要使用该服务，一个域名证书及其“www”子域名就是免费的。",
+      "status": "active",
+      "first_seen": "2026-12-28",
+      "updated_at": "2026-12-28"
+    },
+    {
       "id": "efbd677b1d08",
       "kind": "entry",
       "name": "Safety",
@@ -7135,6 +7200,19 @@
       "status": "active",
       "first_seen": "2026-11-19",
       "updated_at": "2026-11-19"
+    },
+    {
+      "id": "26e62db97d84",
+      "kind": "entry",
+      "name": "Vetter",
+      "url": "https://vetter.sh/",
+      "category": "security-and-pki",
+      "parent": null,
+      "desc_en": "Hourly IP blocklists of addresses caught attacking web servers, logins and ports, plus an IP lookup and AI Shield. Free for the 10,000 strongest attacker IPs, no signup needed.",
+      "desc_zh": "每小时 IP 黑名单，包含被捕获攻击 Web 服务器、登录和端口的地址，以及 IP 查询和 AI Shield。前 10,000 个最强攻击者 IP 免费，无需注册。",
+      "status": "active",
+      "first_seen": "2026-12-28",
+      "updated_at": "2026-12-28"
     },
     {
       "id": "25470ac8d3c8",
@@ -7824,6 +7902,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "f1316c075f4f",
+      "kind": "entry",
+      "name": "EzDIS",
+      "url": "https://www.ezdis.net/en/free-mqtt-broker",
+      "category": "messaging-and-streaming",
+      "parent": null,
+      "desc_en": "Hosted Mosquitto MQTT broker (plus OCPP 1.6J/2.0.1 EV charger server and Traccar-compatible GPS server) with per-sensor credentials, 90-day history, and email alerts. Sensors included free forever (plus 1st EV charger, 1st GPS tracker, and 1st ZKTeco clock free, no credit card required).",
+      "desc_zh": "托管的 Mosquitto MQTT broker（外加 OCPP 1.6J/2.0.1 电动汽车充电器服务器和 Traccar 兼容的 GPS 服务器），包含每个传感器的凭据、90 天历史记录和电子邮件警报。传感器永久免费（外加第 1 个电动汽车充电器、第 1 个 GPS 追踪器和第 1 个 ZKTeco 时钟免费，无需信用卡）。",
+      "status": "active",
+      "first_seen": "2026-12-28",
+      "updated_at": "2026-12-28"
     },
     {
       "id": "2ea0dc40d0d6",
@@ -11074,6 +11165,19 @@
       "status": "active",
       "first_seen": "2026-10-30",
       "updated_at": "2026-10-30"
+    },
+    {
+      "id": "3028b3b6cde0",
+      "kind": "entry",
+      "name": "ValidBounce",
+      "url": "https://validbounce.io/",
+      "category": "email",
+      "parent": null,
+      "desc_en": "Email verification by web app, bulk upload and REST API. It checks syntax, MX and SMTP, includes specialist AOL and Yahoo mailbox validation, and flags disposable, role-based and catch-all addresses. Free tier: 100 free credits after email confirmation, then 100 more renewed automatically each month, no credit card required, plus 5 single checks per 24 hours without an account.",
+      "desc_zh": "通过 Web 应用、批量上传和 REST API 进行邮箱验证。它检查语法、MX 和 SMTP，包括专业的 AOL 和 Yahoo 邮箱验证，并标记一次性、基于角色和通配符地址。免费套餐：邮箱确认后提供 100 个免费积分，之后每月自动续增 100 个积分，无需信用卡，此外每 24 小时提供 5 次无账户单次检查。",
+      "status": "active",
+      "first_seen": "2026-12-28",
+      "updated_at": "2026-12-28"
     },
     {
       "id": "850a07578edf",
@@ -15559,6 +15663,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "bfe5cf7291d9",
+      "kind": "entry",
+      "name": "Lemongraph",
+      "url": "https://www.lemongraph.dev/",
+      "category": "issue-tracking-and-project-management",
+      "parent": null,
+      "desc_en": "Personal task manager and meeting point for daily priorities and AI agents over MCP. Free plan includes tasks from conversations, daily priorities, 3 integrations and 50 file drops/month.",
+      "desc_zh": "个人任务管理器和用于通过 MCP 处理日常优先级和 AI 代理的会议点。免费计划包含来自对话的任务、日常优先级、3 个集成和每月 50 个文件上传。",
+      "status": "active",
+      "first_seen": "2026-12-28",
+      "updated_at": "2026-12-28"
     },
     {
       "id": "f97ad56536ae",
