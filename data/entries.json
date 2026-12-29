@@ -1,18 +1,18 @@
 {
   "meta": {
-    "synced_at": "2026-12-28T01:21:54.703Z",
+    "synced_at": "2026-12-29T03:46:43.764Z",
     "upstream": {
       "url": "https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md",
-      "commit_sha": "c50be883e3841de4aced1e6a39bb82a25cfc7861",
-      "commit_date": "2026-12-27T19:31:28Z"
+      "commit_sha": "f29b404be76b227b4f9291089499c5617b945ea4",
+      "commit_date": "2026-12-28T08:32:34Z"
     },
     "counts": {
       "categories": 57,
-      "active": 1500,
+      "active": 1502,
       "removed": 89,
-      "entries": 1478,
+      "entries": 1480,
       "notes": 22,
-      "translated": 1494
+      "translated": 1496
     }
   },
   "categories": [
@@ -8541,6 +8541,19 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "3e98ca7eccc7",
+      "kind": "entry",
+      "name": "amonit.dev",
+      "url": "https://www.amonit.dev",
+      "category": "monitoring",
+      "parent": null,
+      "desc_en": "Takes your monitoring alerts and wakes up whoever is on call, escalating to the next person if they don't answer. Free for up to 5 users with no time limit: unlimited alerts, push and email notifications, plus 20 phone calls total.",
+      "desc_zh": "接收你的监控警报并唤醒值班人员，如果他们不接听，则升级通知下一个人。免费支持最多 5 名用户，无时间限制：无限警报、推送和电子邮件通知，外加总共 20 次电话呼叫。",
+      "status": "active",
+      "first_seen": "2026-12-29",
+      "updated_at": "2026-12-29"
+    },
+    {
       "id": "5c2c653cc01f",
       "kind": "entry",
       "name": "assertible.com",
@@ -14740,6 +14753,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "27b99aa61eaf",
+      "kind": "entry",
+      "name": "Prontaro",
+      "url": "https://prontaro.com",
+      "category": "tunneling-webrtc-web-socket-servers-and-other-routers",
+      "parent": null,
+      "desc_en": "Expose local services to public URL. Free HTTPS tunnels, MCP, inspector, OAuth with persistent URL. 2 tunnels / 40k requests/mo for free.",
+      "desc_zh": "将本地服务暴露为公共 URL。免费 HTTPS 隧道、MCP、Inspector、带有持久 URL 的 OAuth。免费提供 2 个隧道 / 每月 40k 次请求。",
+      "status": "active",
+      "first_seen": "2026-12-29",
+      "updated_at": "2026-12-29"
     },
     {
       "id": "34fc094c9e61",
