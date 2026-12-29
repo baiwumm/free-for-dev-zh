@@ -107,3 +107,8 @@ pnpm preview        # 本地预览 out/ 静态产物（需先 pnpm build）
 - 本站代码以 MIT 许可开源（见 [LICENSE](./LICENSE)），该许可不覆盖上游数据。
 - 中文描述为机器翻译，仅供快速浏览；免费额度等关键信息请以官网为准。
 - 详见 [NOTICE.md](./NOTICE.md)。
+
+## 福利活动
+
+- **硅基流动 SiliconFlow**：新用户注册实名共得¥32代金券（认证专享礼¥16活动中心手动领取+邀请券¥16自动到账），活动至2026-12-31，PC端实名。[注册链接（含邀请链接）](https://cloud.siliconflow.cn/i/R9ROBqfm)
+
