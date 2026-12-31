@@ -1,18 +1,18 @@
 {
   "meta": {
-    "synced_at": "2026-12-29T03:46:43.764Z",
+    "synced_at": "2026-12-31T01:46:19.283Z",
     "upstream": {
       "url": "https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md",
-      "commit_sha": "f29b404be76b227b4f9291089499c5617b945ea4",
-      "commit_date": "2026-12-28T08:32:34Z"
+      "commit_sha": "198d4d98a463ee4ba6bc899d47e631b98af56f6b",
+      "commit_date": "2026-12-30T20:44:44Z"
     },
     "counts": {
       "categories": 57,
-      "active": 1502,
-      "removed": 89,
-      "entries": 1480,
+      "active": 1504,
+      "removed": 90,
+      "entries": 1482,
       "notes": 22,
-      "translated": 1496
+      "translated": 1495
     }
   },
   "categories": [
@@ -2626,6 +2626,19 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "d55e5f3c855c",
+      "kind": "entry",
+      "name": "Gainflow",
+      "url": "https://gainflow.ai/",
+      "category": "apis-data-and-ml",
+      "parent": null,
+      "desc_en": "Web scraping, search, brand data API. Free 1k credits per month",
+      "desc_zh": null,
+      "status": "active",
+      "first_seen": "2026-12-31",
+      "updated_at": "2026-12-31"
+    },
+    {
       "id": "c971acfa59ef",
       "kind": "entry",
       "name": "Geolocated.io",
@@ -2977,6 +2990,19 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "aa9128e3a0b2",
+      "kind": "entry",
+      "name": "Jobven",
+      "url": "https://jobven.com",
+      "category": "apis-data-and-ml",
+      "parent": null,
+      "desc_en": "JSON API for jobs read directly from employers' own careers sites and applicant tracking systems. Covers over 50 Major ATS platforms such as Workday, Greenhouse, Lever, Ashby, SmartRecruiters and more. Get jobs via a Search API and webhooks, plus a MCP server.  Free plan: 300 jobs a month, plus 2,500 in the first 7 days.",
+      "desc_zh": null,
+      "status": "active",
+      "first_seen": "2026-12-31",
+      "updated_at": "2026-12-31"
+    },
+    {
       "id": "6914e8386efe",
       "kind": "entry",
       "name": "JSON IP",
@@ -3180,19 +3206,6 @@
       "parent": null,
       "desc_en": "Free mock REST API service providing realistic data across 9 domains (e-commerce, finance, healthcare, education, recruitment, social media, stock markets, weather, and aviation). No mandatory signup, no API keys, unlimited requests. Perfect for frontend prototyping, API testing, learning and teaching web development.",
       "desc_zh": "免费的模拟 REST API 服务，提供涵盖 9 个领域（电商、金融、医疗、教育、招聘、社交媒体、股市、天气和航空）的真实数据。无需强制注册，无需 API key，请求数量不限。非常适合前端原型设计、API 测试以及学习和教授 Web 开发。",
-      "status": "active",
-      "first_seen": "2026-10-15",
-      "updated_at": "2026-10-15"
-    },
-    {
-      "id": "d6445868bd90",
-      "kind": "entry",
-      "name": "Mockfly",
-      "url": "https://www.mockfly.dev/",
-      "category": "apis-data-and-ml",
-      "parent": null,
-      "desc_en": "Mockfly is a trusted development tool for API mocking and feature flag management. Quickly generate and control mock APIs with an intuitive interface. The free tier offers 500 requests per day.",
-      "desc_zh": "Mockfly 是一款值得信赖的 API 模拟与 feature flag 管理开发工具。通过直观的界面快速生成和控制 mock API。免费层每天提供 500 次请求。",
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
@@ -17173,6 +17186,19 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "887491188e7a",
+      "kind": "entry",
+      "name": "routeforge.eu",
+      "url": "https://routeforge.eu/",
+      "category": "data-visualization-on-maps",
+      "parent": null,
+      "desc_en": "Routing API for Europe with truck routes, tolls, route optimisation (VRP), matrix, isochrones and geocoding. 10,000 Basic and 500 Pro requests free every month, no card needed.",
+      "desc_zh": null,
+      "status": "active",
+      "first_seen": "2026-12-31",
+      "updated_at": "2026-12-31"
+    },
+    {
       "id": "1cfad0af2e98",
       "kind": "entry",
       "name": "stadiamaps.com",
@@ -19771,6 +19797,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "d6445868bd90",
+      "kind": "entry",
+      "name": "Mockfly",
+      "url": "https://www.mockfly.dev/",
+      "category": "apis-data-and-ml",
+      "parent": null,
+      "desc_en": "Mockfly is a trusted development tool for API mocking and feature flag management. Quickly generate and control mock APIs with an intuitive interface. The free tier offers 500 requests per day.",
+      "desc_zh": "Mockfly 是一款值得信赖的 API 模拟与 feature flag 管理开发工具。通过直观的界面快速生成和控制 mock API。免费层每天提供 500 次请求。",
+      "status": "removed",
+      "first_seen": "2026-10-15",
+      "updated_at": "2026-12-31"
     },
     {
       "id": "66ae75c313af",
