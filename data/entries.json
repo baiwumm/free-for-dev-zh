@@ -1,16 +1,16 @@
 {
   "meta": {
-    "synced_at": "2026-12-31T01:46:19.283Z",
+    "synced_at": "2027-01-02T02:02:02.872Z",
     "upstream": {
       "url": "https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md",
-      "commit_sha": "198d4d98a463ee4ba6bc899d47e631b98af56f6b",
-      "commit_date": "2026-12-30T20:44:44Z"
+      "commit_sha": "9fd5be974d048310a530f6ab84f3c6fc48b4d4e1",
+      "commit_date": "2027-01-01T14:11:54Z"
     },
     "counts": {
       "categories": 57,
-      "active": 1504,
+      "active": 1508,
       "removed": 90,
-      "entries": 1482,
+      "entries": 1486,
       "notes": 22,
       "translated": 1495
     }
@@ -2754,6 +2754,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "e548b6a5f3c7",
+      "kind": "entry",
+      "name": "InternetData",
+      "url": "https://internetdata.io",
+      "category": "apis-data-and-ml",
+      "parent": null,
+      "desc_en": "Trusted IP data and domain intelligence. Free 50k requests per month, offering geolocation, anonymity, ownership, network, services and domain data.",
+      "desc_zh": null,
+      "status": "active",
+      "first_seen": "2027-01-02",
+      "updated_at": "2027-01-02"
     },
     {
       "id": "8ba31bbb067b",
@@ -8671,6 +8684,19 @@
       "updated_at": "2026-10-15"
     },
     {
+      "id": "e069eeb6fd1f",
+      "kind": "entry",
+      "name": "Cronlark",
+      "url": "https://cronlark.com",
+      "category": "monitoring",
+      "parent": null,
+      "desc_en": "Heartbeat monitoring for cron jobs and scheduled tasks. Alerts you when a job is late, missing or reports a failure, then again on return to success. Free for personal projects, up to 20 monitors.",
+      "desc_zh": null,
+      "status": "active",
+      "first_seen": "2027-01-02",
+      "updated_at": "2027-01-02"
+    },
+    {
       "id": "ee7ac0717fe0",
       "kind": "entry",
       "name": "watchcron.com",
@@ -10840,6 +10866,19 @@
       "status": "active",
       "first_seen": "2026-10-15",
       "updated_at": "2026-10-15"
+    },
+    {
+      "id": "33184b8dcb5a",
+      "kind": "entry",
+      "name": "Mailvetted",
+      "url": "https://mailvetted.com",
+      "category": "email",
+      "parent": null,
+      "desc_en": "100 free email verifications per month",
+      "desc_zh": null,
+      "status": "active",
+      "first_seen": "2027-01-02",
+      "updated_at": "2027-01-02"
     },
     {
       "id": "6ad166722e2c",
@@ -19134,6 +19173,19 @@
       "status": "active",
       "first_seen": "2026-12-16",
       "updated_at": "2026-12-16"
+    },
+    {
+      "id": "c508fb1b68db",
+      "kind": "entry",
+      "name": "ScreenshotRun.com",
+      "url": "https://screenshotrun.com",
+      "category": "screenshot-apis",
+      "parent": null,
+      "desc_en": "An API for taking screenshots that lets you convert any web page into images in several formats. You can also take screenshots for AI agents using access via the MCP server. The service provides 200 free screenshots each month.",
+      "desc_zh": null,
+      "status": "active",
+      "first_seen": "2027-01-02",
+      "updated_at": "2027-01-02"
     },
     {
       "id": "9837d2f48a39",
